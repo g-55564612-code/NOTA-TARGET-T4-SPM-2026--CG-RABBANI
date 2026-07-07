@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Topik Fokus Sejarah SPM 2026 — Tingkatan 4 | SMKDUMA</title>
+<style>
+:root{
+  --navy:#122A4C; --navy-deep:#0B1B33; --gold:#C9A227; --gold-soft:#E7CE7A;
+  --maroon:#7A1E2B; --paper:#F8F4EA; --card:#FFFFFF; --ink:#1E2430;
+  --muted:#5B6472; --line:#E2DACA; --ok:#1E7A46;
+  --shadow:0 4px 14px rgba(18,42,76,.10);
+}
+body.dark{
+  --navy:#16325B; --navy-deep:#0A1526; --gold:#D9B23A; --gold-soft:#8A7530;
+  --maroon:#B3475A; --paper:#101722; --card:#182234; --ink:#EDEAE0;
+  --muted:#9AA6B8; --line:#2A3850; --ok:#4CC98A;
+  --shadow:0 4px 14px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  background:var(--paper); color:var(--ink); line-height:1.62; font-size:16px;
+  transition:background .3s, color .3s;
+}
+.songket{
+  height:14px;
+  background:
+    repeating-linear-gradient(45deg, var(--gold) 0 8px, var(--navy) 8px 16px, var(--maroon) 16px 24px, var(--navy) 24px 32px);
+}
+header{
+  background:linear-gradient(160deg, var(--navy-deep), var(--navy));
+  color:#fff; padding:28px 20px 24px; position:relative;
+}
+.wrap{max-width:1060px; margin:0 auto; padding:0 4px;}
+.eyebrow{
+  display:inline-block; font-size:.72rem; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--gold-soft); border:1px solid var(--gold); border-radius:999px;
+  padding:4px 14px; margin-bottom:12px;
+}
+h1{
+  font-family:Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-size:clamp(1.6rem, 4.2vw, 2.5rem); line-height:1.18; font-weight:700;
+}
+h1 .gold{color:var(--gold);}
+.sub{color:#D8E0EE; margin-top:10px; font-size:.95rem; max-width:720px;}
+.topbar{display:flex; justify-content:space-between; align-items:flex-start; gap:16px; flex-wrap:wrap;}
+.hdr-btns{display:flex; gap:8px; flex-shrink:0;}
+.mode-btn{
+  background:transparent; color:#fff; border:1px solid rgba(255,255,255,.4);
+  border-radius:999px; padding:8px 16px; cursor:pointer; font-size:.85rem;
+  transition:background .2s;
+}
+.mode-btn:hover{background:rgba(255,255,255,.12);}
+/* ===== Panel kawalan ===== */
+.controls{
+  background:var(--card); border:1px solid var(--line); border-radius:14px;
+  box-shadow:var(--shadow); padding:16px 18px; margin:-26px auto 22px; max-width:1060px;
+  position:relative; z-index:2;
+}
+.controls .row{display:flex; gap:12px; flex-wrap:wrap; align-items:center;}
+#search{
+  flex:1; min-width:220px; padding:10px 14px; border:1.5px solid var(--line);
+  border-radius:10px; font-size:.95rem; background:var(--paper); color:var(--ink);
+}
+#search:focus{outline:2px solid var(--gold); border-color:var(--gold);}
+.tabs{display:flex; gap:8px; flex-wrap:wrap;}
+.tab{
+  border:1.5px solid var(--navy); color:var(--navy); background:transparent;
+  padding:8px 18px; border-radius:999px; cursor:pointer; font-weight:600; font-size:.88rem;
+  transition:all .18s;
+}
+body.dark .tab{border-color:var(--gold); color:var(--gold);}
+.tab.active{background:var(--navy); color:#fff;}
+body.dark .tab.active{background:var(--gold); color:var(--navy-deep);}
+.progress-line{margin-top:14px;}
+.progress-track{height:10px; background:var(--line); border-radius:999px; overflow:hidden;}
+.progress-fill{height:100%; width:0%; background:linear-gradient(90deg, var(--gold), var(--maroon)); border-radius:999px; transition:width .35s;}
+.progress-label{font-size:.82rem; color:var(--muted); margin-top:6px;}
+.legend{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; font-size:.78rem; color:var(--muted); align-items:center;}
+/* ===== Badge ===== */
+.badge{
+  display:inline-block; font-size:.68rem; font-weight:700; letter-spacing:.05em;
+  padding:3px 10px; border-radius:999px; white-space:nowrap;
+}
+.b-keluar{background:var(--maroon); color:#fff;}
+.b-fokus2{background:var(--gold); color:#3A2E00;}
+.b-fokus1{background:transparent; color:var(--gold); border:1.5px solid var(--gold);}
+body.dark .b-fokus2{color:#241D00;}
+/* ===== Bab & topik ===== */
+main{max-width:1060px; margin:0 auto; padding:0 20px 50px;}
+.tajuk-block{margin-bottom:34px;}
+.tajuk-head{
+  display:flex; align-items:baseline; gap:12px; border-bottom:3px double var(--gold);
+  padding-bottom:8px; margin-bottom:18px;
+}
+.tajuk-head h2{
+  font-family:Georgia, serif; color:var(--maroon); font-size:1.35rem;
+}
+.tajuk-head span{color:var(--muted); font-size:.85rem;}
+.bab-card{
+  background:var(--card); border:1px solid var(--line); border-left:6px solid var(--navy);
+  border-radius:12px; box-shadow:var(--shadow); margin-bottom:18px; overflow:hidden;
+}
+body.dark .bab-card{border-left-color:var(--gold);}
+.bab-head{
+  padding:14px 18px; background:linear-gradient(90deg, rgba(201,162,39,.14), transparent);
+  display:flex; align-items:center; gap:12px; flex-wrap:wrap;
+}
+.bab-num{
+  background:var(--navy); color:var(--gold-soft); font-family:Georgia, serif;
+  font-weight:700; padding:6px 14px; border-radius:8px; font-size:.9rem; white-space:nowrap;
+}
+.bab-title{font-family:Georgia, serif; font-size:1.08rem; font-weight:700; color:var(--ink);}
+.topic{border-top:1px solid var(--line);}
+.topic-btn{
+  width:100%; text-align:left; background:none; border:none; cursor:pointer;
+  padding:13px 18px; display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+  font-size:.97rem; color:var(--ink); font-family:inherit;
+}
+.topic-btn:hover{background:rgba(201,162,39,.08);}
+.topic-btn:focus-visible{outline:2px solid var(--gold); outline-offset:-2px;}
+.caret{
+  margin-left:auto; transition:transform .25s; color:var(--maroon); font-weight:700;
+  flex-shrink:0;
+}
+.topic.open .caret{transform:rotate(90deg);}
+.topic-title{font-weight:600;}
+.done-box{width:17px; height:17px; accent-color:var(--maroon); cursor:pointer; flex-shrink:0;}
+.topic.done .topic-title{color:var(--ok);}
+.topic.done .topic-title::after{content:" ✓"; color:var(--ok);}
+.topic-body{
+  display:none; padding:6px 22px 20px 46px; font-size:.94rem; color:var(--ink);
+  animation:fadeIn .25s ease;
+}
+.topic.open .topic-body{display:block;}
+@keyframes fadeIn{from{opacity:0; transform:translateY(-4px);} to{opacity:1; transform:none;}}
+.topic-body h4{
+  color:var(--maroon); font-size:.92rem; margin:14px 0 6px;
+  text-transform:uppercase; letter-spacing:.06em;
+}
+.topic-body h4:first-child{margin-top:4px;}
+.topic-body ul{margin:4px 0 8px 20px;}
+.topic-body ul ul{margin-top:2px;}
+.topic-body li{margin-bottom:4px;}
+.topic-body b{color:var(--navy);}
+body.dark .topic-body b{color:var(--gold-soft);}
+.topic-body .nota{
+  background:rgba(201,162,39,.12); border-left:4px solid var(--gold);
+  padding:8px 12px; border-radius:0 8px 8px 0; margin:10px 0; font-size:.88rem;
+}
+.topic-body table{border-collapse:collapse; width:100%; margin:8px 0; font-size:.88rem;}
+.topic-body th{background:var(--navy); color:#fff; padding:6px 10px; text-align:left;}
+.topic-body td{border:1px solid var(--line); padding:6px 10px; vertical-align:top;}
+.hidden{display:none !important;}
+.empty-msg{
+  text-align:center; color:var(--muted); padding:40px 0; font-style:italic; display:none;
+}
+footer{
+  background:var(--navy-deep); color:#B9C4D6; text-align:center;
+  padding:22px 16px; font-size:.8rem; line-height:1.7;
+}
+footer .gold{color:var(--gold-soft);}
+@media (max-width:600px){
+  .topic-body{padding-left:20px;}
+  .bab-head{padding:12px 14px;}
+}
+/* ===== Animasi hidup ===== */
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes drift{0%{transform:translate(0,0) scale(1); opacity:.5}25%{opacity:.9}50%{transform:translate(30px,-40px) scale(1.25); opacity:.55}75%{opacity:.85}100%{transform:translate(0,0) scale(1); opacity:.5}}
+@keyframes shimmerMove{0%{background-position:0 0}100%{background-position:64px 0}}
+@keyframes glowPulse{0%,100%{box-shadow:0 0 8px 2px rgba(231,206,122,.55)}50%{box-shadow:0 0 22px 8px rgba(231,206,122,.95)}}
+@keyframes swing{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes popIn{0%{transform:translateY(16px) scale(.9); opacity:0}100%{transform:translateY(0) scale(1); opacity:1}}
+@keyframes barShine{0%{left:-40%}100%{left:110%}}
+@keyframes starTwinkle{0%,100%{opacity:.9; transform:scale(1)}50%{opacity:.45; transform:scale(.82)}}
+
+.songket{background-size:64px 14px; animation:shimmerMove 5s linear infinite;}
+
+header{overflow:hidden;}
+.orb{
+  position:absolute; border-radius:50%; pointer-events:none; z-index:0;
+  background:radial-gradient(circle, rgba(231,206,122,.85), rgba(231,206,122,0) 70%);
+  animation:drift 9s ease-in-out infinite;
+}
+.orb.o1{width:90px;height:90px; top:12%; left:6%; animation-duration:11s;}
+.orb.o2{width:56px;height:56px; top:58%; left:22%; animation-duration:8s; animation-delay:-3s;}
+.orb.o3{width:120px;height:120px; top:20%; right:14%; animation-duration:13s; animation-delay:-5s;}
+.orb.o4{width:44px;height:44px; bottom:10%; right:30%; animation-duration:7s; animation-delay:-2s;}
+.orb.o5{width:70px;height:70px; top:5%; left:48%; animation-duration:10s; animation-delay:-6s;}
+header .wrap{position:relative; z-index:1;}
+
+.bab-icon{
+  display:inline-block; font-size:1.35rem; margin-right:10px;
+  animation:floatY 3.2s ease-in-out infinite;
+}
+.bab-card:nth-child(odd) .bab-icon{animation-duration:3.8s; animation-delay:-1.4s;}
+
+.badge.b-fokus2{animation:starTwinkle 2.2s ease-in-out infinite;}
+
+.progress-track{position:relative; overflow:hidden;}
+.progress-track::after{
+  content:""; position:absolute; top:0; left:-40%; width:36%; height:100%;
+  background:linear-gradient(105deg, transparent, rgba(255,255,255,.55), transparent);
+  animation:barShine 2.6s ease-in-out infinite;
+}
+
+/* ===== Lampu tip ===== */
+.lampu-btn{
+  position:fixed; bottom:22px; right:22px; z-index:60;
+  width:58px; height:58px; border-radius:50%; border:2px solid var(--gold);
+  background:linear-gradient(160deg, var(--navy-deep), var(--navy));
+  font-size:1.6rem; cursor:pointer; line-height:1;
+  animation:glowPulse 2.4s ease-in-out infinite;
+  transition:transform .2s;
+}
+.lampu-btn:hover{transform:scale(1.12);}
+.lampu-btn .bulb{display:inline-block; animation:swing 2.8s ease-in-out infinite;}
+.lampu-pop{
+  position:fixed; bottom:92px; right:22px; z-index:60; max-width:330px;
+  background:var(--card); color:var(--ink); border:1.5px solid var(--gold);
+  border-radius:16px 16px 4px 16px; padding:16px 18px 14px;
+  box-shadow:0 0 26px rgba(201,162,39,.45), var(--shadow);
+  display:none; animation:popIn .35s ease;
+}
+.lampu-pop.show{display:block;}
+.lampu-pop h5{
+  font-size:.72rem; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--maroon); margin-bottom:6px;
+}
+body.dark .lampu-pop h5{color:var(--gold-soft);}
+.lampu-pop p{font-size:.9rem; line-height:1.55;}
+.lampu-pop .lp-next{
+  margin-top:10px; background:var(--navy); color:#fff; border:none; border-radius:999px;
+  padding:6px 14px; font-size:.78rem; cursor:pointer;
+}
+.lampu-pop .lp-close{
+  position:absolute; top:6px; right:10px; background:none; border:none;
+  font-size:1rem; cursor:pointer; color:var(--muted);
+}
+@media (prefers-reduced-motion: reduce){
+  .orb, .songket, .bab-icon, .badge.b-fokus2, .progress-track::after, .lampu-btn, .lampu-btn .bulb{animation:none;}
+}
+@media print{
+  .controls, .mode-btn, .hdr-btns, .done-box, footer, .orb, .lampu-btn, .lampu-pop{display:none;}
+  .topic-body{display:block !important;}
+  .bab-card{box-shadow:none;}
+}
+</style>
+</head>
+<body>
+<div class="songket"></div>
+<header>
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div><div class="orb o5"></div>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <span class="eyebrow">SMK Dato' Undang Musa Al-Haj · Panitia Sejarah</span>
+        <h1>Topik Fokus <span class="gold">Sejarah SPM 2026</span><br>Tingkatan 4 · Bab 1 – 10</h1>
+        <p class="sub">Nota bacaan tersusun mengikut topik yang disasarkan keluar dalam SPM 2026. Tanda ✓ setiap topik yang telah selesai dibaca dan pantau kemajuan ulang kaji anda.</p>
+      </div>
+      <div class="hdr-btns">
+        <button class="mode-btn" onclick="window.print()">🖨️ Cetak</button>
+        <button class="mode-btn" id="modeBtn" onclick="toggleMode()">🌙 Mod Gelap</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="controls">
+    <div class="row">
+      <input type="text" id="search" placeholder="🔍 Cari topik... (cth: Malayan Union, nasionalisme, darurat)" oninput="applyFilter()">
+      <div class="tabs">
+        <button class="tab active" data-tajuk="all" onclick="setTab(this)">Semua</button>
+        <button class="tab" data-tajuk="9" onclick="setTab(this)">Tajuk 9</button>
+        <button class="tab" data-tajuk="10" onclick="setTab(this)">Tajuk 10</button>
+        <button class="tab" data-tajuk="11" onclick="setTab(this)">Tajuk 11</button>
+      </div>
+    </div>
+    <div class="progress-line">
+      <div class="progress-track"><div class="progress-fill" id="pFill"></div></div>
+      <div class="progress-label" id="pLabel">0 / 0 topik selesai dibaca</div>
+    </div>
+    <div class="legend">
+      <span class="badge b-keluar">SPM/SPMU 2025</span> Sudah keluar tahun lepas — ulang kaji ringan
+      <span class="badge b-fokus2">FOKUS ★★</span> Fokus utama
+      <span class="badge b-fokus1">FOKUS ★</span> Fokus sokongan
+    </div>
+  </div>
+</div>
+
+<main id="content"></main>
+<p class="empty-msg" id="emptyMsg">Tiada topik sepadan dengan carian anda.</p>
+
+<button class="lampu-btn" onclick="toggleLampu()" title="Tip ulang kaji"><span class="bulb">💡</span></button>
+<div class="lampu-pop" id="lampuPop">
+  <button class="lp-close" onclick="toggleLampu(true)">✕</button>
+  <h5>💡 Tip Ulang Kaji</h5>
+  <p id="lampuText"></p>
+  <button class="lp-next" onclick="nextTip()">Tip seterusnya ➜</button>
+</div>
+
+<footer>
+  <span class="gold">Topik Fokus Sejarah SPM 2026 · Tingkatan 4</span><br>
+  Kandungan berdasarkan Nota Modul Sejarah Tingkatan 4 (Bab 1–10)<br>
+  Disediakan oleh <b>Cikgu Muhammad Rabbani bin Tuah Marzuki</b> untuk kegunaan pelajar SMK Dato' Undang Musa Al-Haj, Jelebu
+</footer>
+
+<script>
+const DATA = [
+{tajuk:"9", label:"Tajuk 9", babs:[
+{bab:"Bab 1", title:"Warisan Negara Bangsa", topics:[
+{t:"Ciri-ciri Negara Bangsa: Kerajaan Alam Melayu & Kesultanan Melayu Melaka", badges:["keluar:SPMU/SPM 2025 (KAM)","f2"], c:`
+<h4>Ciri Negara Bangsa Kerajaan Alam Melayu (KAM)</h4>
+<ul>
+<li><b>Raja</b> — tonggak utama kerajaan, dibantu para pembesar, memperoleh ketaatan rakyat dan <b>dianggap suci</b>. Contoh: Raja Champa dianggap pemerintah yang suci dan dikaitkan dengan Dewa Siva.</li>
+<li><b>Undang-undang</b> — memastikan kesejahteraan kerajaan dan menjadi <b>panduan pentadbiran</b>. Contoh: kerajaan Majapahit mengamalkan undang-undang <i>Kutara Manawa</i>.</li>
+<li><b>Wilayah pengaruh</b> — kawasan yang rakyatnya <b>menerima dan memperakui</b> pemerintahan seseorang raja. Contoh: kerajaan Funan mempunyai wilayah pengaruh dari Sungai Mekong, Teluk Cam Ranh, selatan Myanmar hingga Segenting Kra.</li>
+<li><b>Rakyat</b> — penduduk dalam sesebuah wilayah yang <b>setia kepada raja</b> dan tidak menderhaka. Contoh: rakyat Srivijaya membuktikan kesetiaan melalui upacara persetiaan dan meminum air sumpah.</li>
+</ul>
+<h4>Ciri Negara Bangsa Kesultanan Melayu Melaka (KMM)</h4>
+<ul>
+<li><b>Kerajaan</b> — muncul disebabkan adanya raja (pemerintah tertinggi) dibantu pembesar; <b>Sistem Pembesar Empat Lipatan</b> memperkukuh pemerintahan beraja. Gelaran <b>sultan</b> digunakan selepas kedatangan Islam.</li>
+<li><b>Rakyat</b> — menumpahkan <b>taat setia</b> kepada Sultan Melaka dan mematuhi undang-undang; terdiri daripada <b>orang Melayu dan Orang Laut</b>.</li>
+<li><b>Kedaulatan</b> — lambang kekuasaan tertinggi sultan; <b>hak mutlak sultan</b> untuk mengawal rakyat dan wilayah, diakui kerajaan lain, bebas daripada campur tangan kuasa asing, serta diiktiraf oleh kerajaan <b>Dinasti Ming</b> melalui utusan yang diketuai Laksamana Cheng Ho.</li>
+<li><b>Wilayah pengaruh</b> — merangkumi keseluruhan Semenanjung Tanah Melayu dan pantai timur Sumatera, diperoleh melalui <b>penaklukan, naungan dan perkahwinan</b>.</li>
+<li><b>Undang-undang</b> — dua undang-undang bertulis: <b>Hukum Kanun Melaka</b> dan <b>Undang-Undang Laut Melaka</b>.</li>
+<li><b>Lambang kebesaran</b> — identiti dan simbol kedaulatan sultan: <b>adat istiadat, penggunaan warna, nobat, regalia dan cap mohor</b> (mengesahkan arahan sultan).</li>
+</ul>
+<div class="nota">Hierarki sosial KMM: Sultan dan pembesar (golongan pemerintah) → golongan merdeka dan hamba (golongan diperintah). Sultan menjamin kesejahteraan rakyat; rakyat mengakui kekuasaan sultan.</div>
+`},
+{t:"Sistem Perundangan KMM: Hukum Kanun Melaka & Undang-Undang Laut Melaka", badges:["keluar:SPMU 2025 (HKM)","f2"], c:`
+<h4>Hukum Kanun Melaka (44 Fasal)</h4>
+<ul>
+<li><b>Jenayah</b> — hukuman setimpal dikenakan terhadap perbuatan jenayah. <b>Fasal 5.1</b>: membunuh tanpa pengetahuan raja/pembesar → dihukum bunuh. <b>Fasal 4</b>: hukuman bunuh kepada sesiapa yang ingkar arahan dan memalsukan titah sultan.</li>
+<li><b>Peranan sultan dan pembesar</b> — <b>Fasal 1</b> menjelaskan tugas sultan, Bendahara, Temenggung dan Penghulu Bendahari. Sultan bertanggungjawab melantik pembesar.</li>
+<li><b>Kekeluargaan</b> — mewujudkan keharmonian keluarga. <b>Fasal 26</b>: pernikahan memerlukan empat orang saksi; hamba abdi dan wanita tidak boleh menjadi saksi pernikahan.</li>
+<li><b>Ekonomi</b> — mengawal perdagangan mengikut ajaran Islam. <b>Fasal 30</b>: amalan riba diharamkan; peniaga hendaklah akil baligh, siuman dan melafazkan niat jual beli.</li>
+</ul>
+<h4>Undang-Undang Laut Melaka</h4>
+<div class="nota">Diusahakan oleh nakhoda Melaka — <b>Nakhoda Jenal, Nakhoda Diri dan Nakhoda Sahak</b> — dan diperkenankan oleh <b>Sultan Mahmud Shah</b>.</div>
+<ul>
+<li><b>Peranan nakhoda</b> — semua pihak mematuhi arahan nakhoda. <b>Fasal 13.1</b>: nakhoda diberi keutamaan berniaga selama empat hari. <b>Fasal 13.3</b>: nakhoda perlu bermesyuarat dengan semua orang dalam kapal sebelum singgah di tempat luar senarai persinggahan.</li>
+<li><b>Pelayaran</b> — <b>Fasal 9</b>: malim harus arif tentang ilmu pelayaran (keadaan ombak, arus, kedudukan bulan dan bintang); jika lalai hingga berlaku kerosakan, dijatuhi hukuman bunuh.</li>
+<li><b>Jenayah</b> — <b>Fasal 5</b>: sesiapa yang berkelakuan jahat dan membunuh orang di atas kapal dikenakan hukuman mati.</li>
+<li><b>Percukaian</b> — sistematik dan adil. <b>Fasal 6.3</b>: nakhoda menentukan cukai penumpang, iaitu satu persepuluh daripada hasil penumpang sekiranya ingin turun sebelum sampai janjinya (tiga tahun, tiga bulan atau tiga hari).</li>
+</ul>
+`},
+{t:"Sistem Pentadbiran KMM", badges:["f2"], c:`
+<h4>Sistem Pembesar Empat Lipatan</h4>
+<ul>
+<li>Menjadikan pentadbiran KMM <b>lancar dan tersusun</b>. Sultan <b>mengetuai pemerintahan</b> dan berkuasa dalam segala aspek — pemerintahan, peperangan, hubungan diplomatik dan agama.</li>
+<li>Sultan memberikan kuasa mentadbir wilayah, sungai atau pulau kepada <b>Pembesar Berempat</b> yang dikenali sebagai <b>kawasan pegangan</b>.</li>
+</ul>
+<table>
+<tr><th>Pembesar</th><th>Tugas dan peranan</th></tr>
+<tr><td><b>Bendahara</b></td><td>Ketua pentadbir · Ketua turus angkatan tentera · Menasihati sultan · Pemangku sultan</td></tr>
+<tr><td><b>Penghulu Bendahari</b></td><td>Menguruskan perbendaharaan secara teratur</td></tr>
+<tr><td><b>Temenggung</b></td><td>Menjaga keselamatan kota Melaka</td></tr>
+<tr><td><b>Laksamana</b></td><td>Panglima angkatan laut Melaka</td></tr>
+<tr><td><b>Syahbandar</b></td><td>Mengutip cukai di pelabuhan</td></tr>
+<tr><td><b>Pembesar lain</b></td><td>Mengutip cukai di kawasan pegangan (Bentara, Orang Kaya, hulubalang, penghulu)</td></tr>
+</table>
+<h4>Dua Peringkat Pentadbiran</h4>
+<ul>
+<li><b>Peringkat pusat</b> — dilaksanakan oleh Pembesar Berempat; hubungan dua hala serta <b>permuafakatan</b> antara sultan dengan pembesar mewujudkan pentadbiran yang sempurna dan mengelakkan tindakan sewenang-wenangnya. Mempunyai <b>sistem kewangan</b> teratur (urusan perdagangan, cukai dan ufti daripada wilayah takluk/naungan — hasil digunakan untuk membeli senjata dan membina istana) serta <b>sistem keselamatan yang kemas</b> di darat dan di laut.</li>
+<li><b>Peringkat jajahan</b> — pembesar dilantik oleh sultan dan Pembesar Berempat untuk <b>menguruskan pentadbiran di daerah dan kampung</b>; menjaga keamanan dan dibenarkan mengutip cukai.</li>
+</ul>
+`},
+{t:"Peranan Pemerintah & Rakyat", badges:["f1"], c:`
+<div class="nota">Rakyat dan pemerintah saling berkait selaras dengan konsep <b>waadat</b>, iaitu perjanjian.</div>
+<h4>Golongan Pemerintah (sultan, pembesar, kerabat raja dan ulama)</h4>
+<ul>
+<li><b>Peranan sultan</b>: (a) menaungi dan menjaga keselamatan rakyat, (b) mewujudkan perpaduan rakyat, (c) bertanggungjawab terhadap kemakmuran dan kestabilan kerajaan, (d) memperkenalkan undang-undang untuk mengawal rakyat.</li>
+<li><b>Peranan pembesar</b>: (a) memelihara keamanan dan kebajikan rakyat di kawasan pegangan, (b) menjadi perantara antara sultan dengan rakyat, (c) mengutip hasil melalui <b>sistem serah</b> dan membekalkan tenaga tentera melalui <b>sistem kerah</b>.</li>
+</ul>
+<h4>Peranan Rakyat (peniaga, petani, tukang, nelayan; hamba)</h4>
+<ul>
+<li>Menunjukkan taat setia kepada pemerintah.</li>
+<li>Mematuhi segala arahan pemerintah dan tidak menderhaka kerana takut ditimpa <b>tulah</b>.</li>
+<li>Menjadi tentera.</li>
+<li>Menghadiri majlis umum seperti gotong-royong; menjadi pengayuh atau pendayung kapal perang.</li>
+<li>Menyumbang tenaga kerja melalui sistem kerah seperti membina istana atau jalan.</li>
+</ul>
+`}
+]},
+{bab:"Bab 2", title:"Kebangkitan Nasionalisme", topics:[
+{t:"Maksud Nasionalisme & Pendapat Tokoh", badges:["keluar:SPM 2025"], c:`
+<h4>Maksud Nasionalisme</h4>
+<ul>
+<li><b>Perasaan cinta</b> yang mendalam terhadap bangsa dan negara.</li>
+<li><b>Semangat kebangsaan</b> — sikap dan pendekatan berkaitan perjuangan menentang penjajahan serta pembelaan terhadap bangsa dan negara.</li>
+<li><b>Gerakan</b> untuk mencapai kebebasan politik, ekonomi dan sosial daripada penguasaan orang asing.</li>
+</ul>
+<h4>Pendapat Tokoh</h4>
+<ul>
+<li><b>Hans Kohn</b> — satu gerakan yang meletakkan <b>kesetiaan</b> seseorang hanya kepada negara atau bangsanya.</li>
+<li><b>Prof. William R. Roff</b> — kebangkitan nasionalisme Melayu lebih kepada <b>kesedaran dan ketegasan diri</b> disebabkan ancaman terhadap hak kepentingan orang Melayu serta faktor ekonomi.</li>
+<li><b>Dato' Onn Jaafar</b> — hendak <b>menzahirkan suatu bangsa</b> yang lebih tegap dan kuat, boleh berdiri di atas tapak kaki sendiri.</li>
+<li><b>Dr. Burhanuddin al-Helmi</b> — perjuangan menentang penjajahan hendaklah ada <b>persatuan dan perpaduan</b> yang kuat, iaitu <i>National Fronts</i>.</li>
+<li><b>Dr. R. Suntharalingam</b> — fenomena sejagat yang <b>mengiktiraf hak setiap bangsa</b> untuk menubuhkan negara sendiri dan memindahkan kedaulatan kepada rakyat.</li>
+<li><b>Prof. Datuk Zainal Abidin Abdul Wahid</b> — nasionalisme Melayu telah <b>wujud sejak zaman Kesultanan Melayu Melaka</b>; kesetiaan kepada raja merupakan cirinya, berpegang pada faham kebangsaan "Tanah Melayuan".</li>
+<li><b>Prof. Emeritus Tan Sri Dr. Khoo Kay Kim</b> — <b>perjuangan orang Melayu</b> bagi mendapatkan kembali kedudukan unggul dalam negara sendiri.</li>
+</ul>
+`},
+{t:"Perkembangan Idea Nasionalisme di Barat", badges:["f2"], c:`
+<h4>Revolusi Keagungan (Glorious Revolution) 1688 — England (Nasionalisme Antiraja)</h4>
+<ul>
+<li>Berlaku disebabkan <b>keinginan menegakkan kedaulatan parlimen dan hak asasi rakyat</b>.</li>
+<li>Tercetus apabila Raja James II membelakangkan parlimen semasa menggubal undang-undang → ahli parlimen bangkit menentang dengan sokongan <b>Mary II dan Raja William of Orange</b> dari Belanda → James II melarikan diri ke Perancis → <b>peralihan kuasa secara aman tanpa pertumpahan darah</b>.</li>
+<li>Konsep kedaulatan parlimen dan sistem <b>raja berperlembagaan</b> dimantapkan; <b>Bill of Rights</b> digubal.</li>
+</ul>
+<h4>Revolusi Amerika 1776 — Perjuangan Memperoleh Kemerdekaan</h4>
+<ul>
+<li>Reaksi terhadap tindakan <b>British yang tidak melindungi hak penduduk Amerika</b>; menentang akta memungut cukai.</li>
+<li>Melaungkan slogan <b>"tiada cukai tanpa perwakilan"</b> kerana tiada wakil Amerika dalam Parlimen British.</li>
+<li>Menubuhkan kongres diketuai <b>George Washington</b>; Perisytiharan Kemerdekaan Amerika ditulis oleh <b>Thomas Jefferson</b> pada Julai 1776.</li>
+<li>Berakhir 1783 — British mengakui kemerdekaan Amerika; 13 tanah jajahan digabungkan menjadi Amerika Syarikat yang <b>memperkenalkan sistem pemerintahan demokrasi</b>.</li>
+</ul>
+<h4>Revolusi Perancis 1789 (Nasionalisme Antiraja)</h4>
+<ul>
+<li>Memperjuangkan <b>kebebasan, persamaan dan persaudaraan</b> oleh golongan pemikir seperti Jean Jacques Rousseau dan Voltaire.</li>
+<li>Rousseau menulis <i>The Social Contract</i> — keunggulan suara rakyat ("hasrat umum"); <b>kedaulatan suara rakyat lebih tinggi</b> daripada institusi raja dan birokrasi.</li>
+<li>Sasaran: pemerintahan autokratik Raja Louis XVI dan golongan bangsawan; rakyat terbeban dengan pelbagai cukai.</li>
+<li>Golongan revolusi menggempur <b>penjara Bastille</b> dan menggulingkan Raja Louis XVI → <b>berakhirnya sistem pemerintahan beraja</b> dengan kemunculan Republik Perancis.</li>
+</ul>
+`},
+{t:"Nasionalisme di India, China, Uthmaniyah–Mesir & Jepun", badges:["f1"], c:`
+<h4>India</h4>
+<ul>
+<li>Reaksi terhadap <b>dasar imperialisme British</b>; bertitik tolak daripada <b>Dahagi India 1857</b>; pertubuhan Brahmo Samaj dan Arya Samaj menggiatkan kecintaan budaya tempatan.</li>
+<li>Penghujung abad ke-19: <b>kemunculan golongan intelektual</b> — <b>Indian National Congress (INC) 1885</b> dan <b>Liga Muslim 1906</b>. Awal abad ke-20: gerakan bersifat keras (Bal Gangadhar Tilak, Bipin Chandra Pal).</li>
+<li>Selepas PD1, INC diterajui <b>Mahatma Gandhi</b> (dasar tidak bekerjasama). <b>14 Ogos 1947</b> — Pakistan merdeka (Muhammad Ali Jinnah); <b>15 Ogos 1947</b> — India merdeka (Jawaharlal Nehru sebagai PM pertama).</li>
+</ul>
+<h4>China</h4>
+<ul>
+<li><b>Mengukuhkan peradaban China</b> daripada ancaman kuasa asing; bermula dengan penentangan terhadap <b>kelemahan Dinasti Manchu</b>; gerakan seterusnya <b>bercorak anti-Barat</b>.</li>
+<li><b>Dr. Sun Yat Sen</b> mengemukakan <b>Tiga Prinsip Rakyat</b> (San Min Chu-i): nasionalisme, demokrasi dan kebajikan sosial — asas <b>Revolusi China 1911</b> → menumbangkan Dinasti Manchu dan <b>kemunculan pemerintahan republik</b>.</li>
+</ul>
+<h4>Empayar Uthmaniyah dan Mesir</h4>
+<ul>
+<li>Kesedaran <b>mempertahankan sistem pemerintahan Islam dan agama Islam</b> yang diancam imperialisme Barat pada abad ke-19.</li>
+<li><b>Gerakan Islah</b> — dipelopori <b>Sayyid Jamal al-Din al-Afghani</b> dan <b>Sheikh Muhammad Abduh</b>; menyeru umat Islam berpegang pada ajaran Islam sebenar berpandukan al-Quran dan Hadis.</li>
+<li><b>Gerakan Pan-Islamisme</b> — 1883, al-Afghani menubuhkan kumpulan <b>al-Urwah al-Wuthqa</b> untuk memperkuat persaudaraan dan membawa umat Islam kepada kemajuan.</li>
+</ul>
+<h4>Jepun</h4>
+<ul>
+<li><b>Kesedaran untuk mencapai kemajuan</b> bagi mengelakkan ancaman imperialisme Barat.</li>
+<li>Maharaja <b>Mikado Meiji (1868)</b> melancarkan <b>gerakan pemulihan Jepun</b>; prinsip dan <b>semangat bushido</b> dijadikan asas membina nasionalisme.</li>
+<li>Jepun muncul sebagai negara perindustrian dan kuasa tentera yang kuat di Asia pada awal abad ke-20.</li>
+</ul>
+`},
+{t:"Nasionalisme di Filipina, Indonesia & Thailand", badges:["keluar:SPM 2025 (Thailand)","f1"], c:`
+<h4>Filipina</h4>
+<ul>
+<li><b>Jose Rizal</b> — memimpin <b>Gerakan Propaganda</b> yang menuntut Filipina dijadikan sebahagian wilayah Sepanyol; 1892 menubuhkan <b>Liga Filipina</b> untuk mendesak perubahan politik, ekonomi dan sosial.</li>
+<li><b>Andres Bonifacio</b> — menubuhkan <b>Katipunan</b> (gerakan revolusioner) untuk kemerdekaan melalui revolusi; menggunakan <b>akhbar Kalayan</b> untuk menyebarkan idea revolusi; memimpin Revolusi Filipina 1896 bersama Emilio Aguinaldo tetapi gagal.</li>
+<li><b>Emilio Aguinaldo</b> — <b>bekerjasama dengan Amerika Syarikat</b> dan berjaya mengusir Sepanyol; 1899 membuat Perisytiharan Kemerdekaan Filipina tetapi tidak diiktiraf oleh Amerika Syarikat.</li>
+</ul>
+<h4>Indonesia</h4>
+<ul>
+<li><b>Berkisarkan isu pendidikan</b> untuk mengubah nasib rakyat akibat dasar penjajah Belanda — <b>dipelopori Raden Adjeng Kartini</b> (karyanya dibukukan dan diterjemahkan ke bahasa Inggeris).</li>
+<li>Berkembang dengan kemunculan pertubuhan lebih tersusun seperti <b>Muhammadiyah</b> untuk mempertahankan agama Islam daripada sekularisme Barat.</li>
+<li>Gerakan menjadi <b>semakin radikal</b> — Parti Nasionalis Indonesia dipimpin <b>Soekarno</b>; 1928, Kongres Pemuda Indonesia melahirkan ikrar <b>"Sumpah Pemuda"</b>.</li>
+</ul>
+<h4>Thailand</h4>
+<ul>
+<li><b>Mempertahankan kedaulatan negara</b> serta menuntut penglibatan rakyat dalam pemerintahan.</li>
+<li><b>Dipelopori oleh Raja Thailand</b> melalui usaha diplomasi dan pemodenan; nasionalisme dalam kalangan rakyat timbul semasa pemerintahan Raja Vajiravudh.</li>
+<li><b>1932 — Revolusi Thai menamatkan pemerintahan raja berkuasa mutlak</b>.</li>
+</ul>
+`},
+{t:"Kesedaran Nasionalisme di Negara Kita: Intelektual, Penulisan & Persatuan", badges:["keluar:SPMU 2025 (Persatuan)","f2"], c:`
+<h4>Kesedaran Awal</h4>
+<ul>
+<li>Usaha pemimpin KMM seperti <b>Sultan Mahmud Shah</b> — mendapatkan kembali Melaka daripada Portugis (tiga kali serangan); <b>Sultan Abdullah Mukarram Shah</b> — mendapatkan kembali Pulau Pinang daripada SHTI.</li>
+<li>Penentangan tokoh tempatan penghujung abad ke-19/awal abad ke-20: Penghulu Dol Said, Dato' Maharaja Lela, Dato' Bahaman, Rentap, Mat Salleh, Tok Janggut dan Haji Abdul Rahman Limbong.</li>
+<li>Dikaitkan juga dengan <b>gerakan Islah</b> — Sheikh Muhammad Tahir Jalaluddin, Haji Abbas Mohd Taha dan Syed Sheikh al-Hadi.</li>
+</ul>
+<h4>Golongan Intelektual ★</h4>
+<ul>
+<li><b>Lepasan Timur Tengah</b> — seperti Syed Sheikh al-Hadi yang menggerakkan idea pembaharuan dalam masyarakat.</li>
+<li><b>Lepasan pendidikan Inggeris dan Melayu</b> — Abdul Kadir Adabi, Dato' Undang Rembau Abdullah Haji Dahan, Mohammad Eunos Abdullah, Ustaz Abu Bakar Mohd Said (Abu Bakar al-Baqir) dan Ibrahim Haji Yaakob — menggunakan akhbar dan menubuhkan persatuan sosioekonomi dan politik untuk menyedarkan rakyat tentang nasionalisme.</li>
+<li><b>Sistem pendidikan</b> — penubuhan madrasah (Madrasah al-Attas Johor Bahru 1914, al-Masyhur Pulau Pinang 1916, al-Idrisiyah Kuala Kangsar 1926) serta MCKK dan <b>SITC</b> yang melahirkan golongan pemimpin rakyat.</li>
+</ul>
+<h4>Penulisan ★★</h4>
+<ul>
+<li><b>Penulisan kreatif</b> — hasil kesusasteraan mengungkap keperitan hidup bangsa yang dijajah: novel <i>Melor Kuala Lumpur</i> (Harun Aminurrashid), cerpen <i>Cerita Awang Putat</i> (Abdul Rahim Kajai), <i>Putera Gunung Tahan</i> dan <i>Anak Mat Lela Gila</i> (Ishak Haji Muhammad / Pak Sako) — menyindir penjajah dan mengingatkan anak bangsa.</li>
+<li><b>Media cetak</b> — akhbar dan majalah sebagai penyalur maklumat: <i>Jawi Peranakan</i> (menegur campur tangan British), <i>Sekola Melayu</i>, <i>Al-Imam</i>, <i>Neracha</i>, <i>Pengasuh</i> (idea pembaharuan) dan <i>Fajar Sarawak</i> (mengkritik dasar Brooke).</li>
+<li>Digerakkan individu seperti Zainal Abidin Ahmad (<b>Za'ba</b>), Muhammad Rakawi Yusuf, Abdul Rahim Kajai, Hajah Zainon Munshi Sulaiman (Ibu Zain) dan Fatimah Yaakub.</li>
+</ul>
+<h4>Persatuan</h4>
+<ul>
+<li><b>Kesatuan Melayu Singapura</b> — mendorong penubuhan persatuan negeri lain (Persatuan Melayu Pahang, Selangor, Negeri Sembilan).</li>
+<li><b>Persaudaraan Sahabat Pena</b> — menghimpunkan wakil persatuan Melayu dari Brunei, Labuan dan Sarawak untuk mengutarakan isu kebangsaan melalui kongres/persidangan.</li>
+<li><b>Kesatuan Melayu Muda (KMM)</b> — berhasrat mewujudkan gagasan <b>Melayu Raya</b> melalui gabungan Tanah Melayu dan Indonesia.</li>
+<li>Perjuangan pertubuhan sosioekonomi oleh golongan berpendidikan Inggeris dan Melayu — Ibrahim Haji Yaakob, Ishak Haji Muhammad, Ahmad Boestamam dan Burhanuddin al-Helmi.</li>
+</ul>
+`}
+]}
+]},
+{tajuk:"10", label:"Tajuk 10", babs:[
+{bab:"Bab 3", title:"Konflik Dunia dan Pendudukan Jepun di Negara Kita", topics:[
+{t:"Perang Dunia Pertama (1914–1918)", badges:["f2"], c:`
+<h4>Faktor Tercetusnya Perang Dunia Pertama</h4>
+<ul>
+<li><b>Persaingan kuasa imperialis</b> — Revolusi Industri menyebabkan kuasa imperialis Eropah (Perancis, Jerman) bersaing <b>mendapatkan tanah jajahan</b> bagi bahan mentah dan pasaran hasil industri.</li>
+<li><b>Pakatan ketenteraan</b> — pakatan <b>Kuasa Tengah</b> dan <b>Pakatan Bertiga</b> terbentuk kesan permusuhan antara kuasa Eropah → ketidakstabilan politik berterusan.</li>
+<li><b>Krisis rantau Balkan</b> — permusuhan Austria-Hungary dengan Serbia; kemuncaknya Putera Mahkota <b>Archduke Ferdinand</b> dan isterinya Sophie dibunuh oleh seorang pemuda Serbia.</li>
+</ul>
+<h4>Pihak yang Terlibat</h4>
+<table>
+<tr><th>Pakatan</th><th>Negara anggota</th></tr>
+<tr><td><b>Kuasa Tengah</b></td><td>Jerman dan Austria-Hungary; disusuli Bulgaria dan empayar Uthmaniyah</td></tr>
+<tr><td><b>Pakatan Bertiga</b></td><td>Britain, Perancis dan Rusia; disokong Serbia, Itali, Romania, Portugal dan Greece</td></tr>
+</table>
+<h4>Kronologi Penting</h4>
+<ul>
+<li><b>28 Julai 1914</b> — Austria-Hungary (sokongan Jerman) mengisytiharkan perang terhadap Serbia; <b>1 Ogos</b> — Jerman perang terhadap Rusia; <b>4 Ogos</b> — Britain menyertai Rusia dan Perancis; <b>April 1917</b> — Amerika Syarikat memihak Pakatan Bertiga; <b>1918</b> — kejayaan berpihak kepada Pakatan Bertiga.</li>
+</ul>
+<h4>Berakhirnya PD1 & Kesannya</h4>
+<ul>
+<li><b>Jerman</b> dipaksa menandatangani gencatan senjata; <b>Amerika Syarikat</b> diiktiraf kuasa besar dunia.</li>
+<li><b>Persidangan Damai Paris (18 Januari 1919)</b> — melahirkan <b>Deklarasi 14 Perkara Woodrow Wilson</b> (penentuan nasib negara oleh rakyat; sempadan berasaskan bangsa).</li>
+<li><b>Perjanjian Versailles (28 Jun 1919)</b> — Jerman bertanggungjawab terhadap kemusnahan, membayar pampasan, mengehadkan angkatan tentera, menyerahkan wilayah; penubuhan <b>Liga Bangsa-Bangsa</b>.</li>
+<li><b>Keruntuhan pemerintahan beraja</b> — Jerman, Austria-Hungary, Rusia dan Uthmaniyah; di Rusia terbentuk kerajaan komunis pertama dunia (<b>Vladimir Lenin</b>); <b>Mustafa Kemal Ataturk</b> mengetuai kerajaan Turki bercorak republik.</li>
+<li><b>Kemunculan negara baharu</b> daripada perpecahan empayar (Czechoslovakia, Yugoslavia, Poland, Iraq, Syria dll).</li>
+<li><b>Kesan terhadap negara kita</b> — Raja-raja Melayu diminta menandatangani perisytiharan perang; British meluluskan undang-undang berkaitan perang serta memanipulasi kemakmuran ekonomi (wang hasil bijih timah dan getah membiayai operasi British).</li>
+</ul>
+`},
+{t:"Faktor Kedatangan Jepun ke Negara Kita", badges:["f2"], c:`
+<ul>
+<li>Serangan Jepun di Tanah Melayu bermula <b>8 Disember 1941</b>; Sarawak dan Sabah pada 16 Disember 1941.</li>
+<li>Menggunakan propaganda <b>"Semangat Asia"</b> dan <b>"Asia untuk Orang Asia"</b> untuk menanamkan semangat <b>antipenjajah Barat</b> dan menonjolkan imej Jepun sebagai pembela negara Asia.</li>
+</ul>
+<h4>Eksploitasi Sumber Bahan Mentah</h4>
+<ul>
+<li><b>Tanah Melayu</b> — bijih timah, getah, emas, bijih besi, arang batu dan bauksit.</li>
+<li><b>Sarawak</b> — sumber minyak terutama di <b>Miri dan Lutong</b>.</li>
+<li>Memenuhi keperluan perindustrian ekoran <b>Pembaharuan Meiji</b> dan operasi ketenteraan; sebahagian rancangan menjayakan pembentukan <b>Lingkungan Sekemakmuran Asia Timur Raya</b>.</li>
+</ul>
+<h4>Kepentingan Strategik Ketenteraan</h4>
+<ul>
+<li>Kedudukan strategik Tanah Melayu di hujung Semenanjung — terletaknya <b>pangkalan tentera laut British, iaitu Singapura</b>.</li>
+<li>Membuka laluan penguasaan Jepun terhadap <b>telaga minyak di Sumatera</b> dan menjayakan operasi penaklukan Pulau Jawa melalui penguasaan Pulau Borneo.</li>
+</ul>
+<h4>Serangan Jepun</h4>
+<ul>
+<li>Bermula dengan pendaratan serentak di Pantai Kuala Pak Amat, Pantai Sabak, Kota Bharu dan Thailand (Singgora dan Patani) pada <b>8 Disember 1941</b>.</li>
+<li>Kapal <b>Repulse</b> dan <b>Prince of Wales</b> digerakkan untuk menyekat kemaraan Jepun tetapi ditenggelamkan di perairan Kuantan.</li>
+<li>Keseluruhan Tanah Melayu jatuh apabila <b>Singapura ditawan pada 15 Februari 1942</b>.</li>
+</ul>
+`},
+{t:"Dasar Pendudukan Jepun di Negara Kita", badges:["f2"], c:`
+<h4>Dasar Pentadbiran</h4>
+<ul>
+<li>Memperkenalkan <b>Pemerintahan Tentera Tanah Melayu</b>; Tanah Melayu digabungkan dengan Sumatera membentuk Kawasan Pertahanan Khas.</li>
+<li>Singapura diasingkan dan dikenali sebagai <b>Syonan-to</b>; Perlis, Kedah, Kelantan dan Terengganu diletakkan di bawah <b>pentadbiran kerajaan Thailand</b>; Sarawak, Sabah dan Brunei digabungkan sebagai <b>Kita Borneo</b>.</li>
+<li><b>Dasar terhadap Raja-raja Melayu</b> — diiktiraf sebagai <b>ketua hal ehwal agama Islam dan adat Melayu</b>; diberikan bayaran pencen; kedudukan sultan di bawah pengawasan Gabenor Jepun.</li>
+<li><b>Dasar kepimpinan tempatan</b> — peluang <b>kenaikan pangkat</b> kepada pemimpin tempatan; menubuhkan Institut Latihan Pemimpin-pemimpin Muda (<b>Koa Kunrenjo</b>) untuk menanam semangat memperjuangkan cita-cita politik Jepun.</li>
+</ul>
+<h4>Dasar Ekonomi</h4>
+<ul>
+<li>Sistem ekonomi kawalan; memperkenalkan <b>Rancangan Pengeluaran Lima Tahun</b>, Jawatankuasa Penyelidikan Bahan dan <b>Rancangan Perindustrian Lima Tahun</b>.</li>
+<li>Mencetak mata wang Jepun yang dikenali sebagai <b>"wang pokok pisang"</b> bagi menggantikan mata wang British.</li>
+</ul>
+<h4>Dasar Sosial</h4>
+<ul>
+<li><b>Pendidikan</b> — menutup sekolah <b>Inggeris dan Cina</b>; memperkenalkan sistem persekolahan Jepun (semangat persaudaraan sejagat, teknologi industri, disiplin, nilai Jepun).</li>
+<li><b>Agama</b> — <b>menghormati</b> agama Islam dan adat Melayu; tidak campur tangan dalam adat resam; meneruskan kelas pengajian al-Quran dan sekolah agama; membentuk Majlis Agama Negeri.</li>
+<li><b>Catuan makanan</b> — <b>Ordinan Kawalan Barangan dan Bahan Penting</b>; kempen "Tambah Lebih Banyak Makanan"; penduduk menghasilkan tempe daripada bijih getah.</li>
+<li><b>Layanan terhadap penduduk</b> — layanan <b>baik kepada orang Melayu</b> dan peribumi yang bekerjasama; membantu orang India menubuhkan Tentera Kebangsaan India (Subhas Chandra Bose); layanan <b>kejam kepada orang Cina</b> lanjutan permusuhan Perang China-Jepun.</li>
+</ul>
+`},
+{t:"Perjuangan Rakyat Menentang Pendudukan Jepun", badges:["f1"], c:`
+<h4>Penentangan Tersusun</h4>
+<ul>
+<li><b>Rejimen Askar Melayu</b> — Batalion Kedua bersama tentera British menentang pendaratan Jepun di Kelantan; terlibat dalam pertempuran di Singapura.</li>
+<li><b>Penentangan MPAJA</b> — ditubuhkan selepas Parti Komunis Malaya bersetuju mewujudkan pasukan sukarela dilatih British; diberikan latihan di Sekolah Latihan Khas Singapura bagi mensabotaj dan perang gerila.</li>
+<li><b>Kerjasama MPAJA–Force 136</b> — Disember 1943; MPAJA memperoleh ubat-ubatan, senjata, kewangan dan latihan ketenteraan daripada British.</li>
+<li><b>Kerjasama Parti Kuomintang dan MPAJA</b> — gerila Cina menubuhkan Tentera Bintang Satu.</li>
+<li><b>Force 136</b> — mendapat latihan di India dan Sri Lanka; dihantar ke Tanah Melayu untuk mendapatkan sokongan orang Melayu; menubuhkan pasukan gerila anti-Jepun.</li>
+</ul>
+<h4>Penentangan Individu ★</h4>
+<ul>
+<li><b>Gurchan Singh</b> — menyebarkan risalah dan propaganda menggunakan nama samaran <b>"Lion of Malaya"</b>; menyamar sebagai wartawan dan mendalangi sabotaj terhadap landasan kereta api.</li>
+<li><b>Sybil Kathigasu</b> — memberikan bantuan <b>ubat-ubatan</b> dan perkhidmatan perubatan kepada gerila anti-Jepun; menyembunyikan radio dan berkongsi maklumat.</li>
+</ul>
+<h4>Gerakan Anti-Jepun di Sarawak dan Sabah</h4>
+<ul>
+<li><b>Operasi Semut</b> — dilaksanakan oleh Australian Services Reconnaissance Department (SRD) untuk mengumpulkan risikan dan melatih orang tempatan melancarkan perang gerila.</li>
+<li><b>Pemberontakan Jesselton</b> — penentangan di Sabah diketuai <b>Albert Kwok</b>; menyerang pejabat pentadbiran, balai polis dan membunuh tentera Jepun di Jesselton, Kota Belud, Menggatal dan Tuaran.</li>
+</ul>
+`},
+{t:"Perkembangan Nasionalisme Zaman Pendudukan Jepun", badges:["f1"], c:`
+<ul>
+<li><b>Perkembangan semangat antipenjajah</b> — bibit kesedaran nasionalisme berkembang sebelum PD2; kejayaan tentera Jepun mengalahkan British <b>menyedarkan orang tempatan bahawa orang Asia mampu mengalahkan orang Eropah</b> yang dianggap kuasa besar.</li>
+<li><b>Perjuangan orang Melayu</b> — anggota Kesatuan Melayu Muda menyertai gerakan bawah tanah sambil bekerjasama dengan pentadbiran Jepun; menubuhkan <b>Kesatuan Rakyat Indonesia Semenanjung (KRIS)</b> bagi mencapai kemerdekaan Tanah Melayu bersama Indonesia.</li>
+<li><b>Kesedaran politik di Sarawak dan Sabah</b> — orang tempatan menjawat jawatan dan kuasa lebih tinggi sebagai pegawai daerah semasa pendudukan Jepun di Sarawak; penubuhan pertubuhan selepas pendudukan Jepun di Sabah seperti <b>Parti Kebangsaan Melayu Labuan (PKML)</b> dan Parti Kebangsaan Melayu Tawau.</li>
+</ul>
+`}
+]},
+{bab:"Bab 4", title:"Era Peralihan Kuasa British di Negara Kita", topics:[
+{t:"Pentadbiran Tentera British (BMA)", badges:["f2"], c:`
+<ul>
+<li>Bermula pada <b>12 September 1945</b> setelah tentera Jepun menyerah kalah; diletakkan di bawah arahan <b>Lord Mountbatten</b>, Pemerintah Tertinggi Tentera Bersekutu di Asia Tenggara.</li>
+</ul>
+<h4>Matlamat BMA</h4>
+<ul>
+<li><b>(a) Mengembalikan kestabilan dan keamanan</b> — <b>membubarkan pasukan MPAJA pada 1 Disember 1945</b> dan mengarahkan semua senjata dikembalikan; namun <b>gagal mengumpulkan senjata</b> serta gagal membanteras kegiatan jenayah, keganasan, kongsi gelap dan masalah ketegangan kaum.</li>
+<li><b>(b) Memulihkan kepercayaan rakyat</b> — rakyat hidup menderita semasa pemerintahan Jepun (kesukaran <b>bekalan makanan dan ubat-ubatan</b>, harga melambung tinggi, penularan wabak penyakit); BMA berusaha memulihkan kerosakan <b>infrastruktur</b>, ladang getah, lombong bijih timah serta membaiki prasarana dan kemudahan kesihatan.</li>
+<li>Namun, kesukaran BMA membawa masuk jentera, alat ganti, mesin dan teknologi menyebabkan sosioekonomi sukar dipulihkan.</li>
+</ul>
+`},
+{t:"Gagasan Malayan Union & Penentangannya", badges:["f1"], c:`
+<h4>Gagasan Malayan Union</h4>
+<ul>
+<li>Diperkenalkan bagi menggantikan BMA untuk <b>melicinkan sistem pentadbiran, meningkatkan pelaburan ekonomi, mengukuhkan pertahanan dan mengekalkan orang asing</b> sebagai sumber tenaga kerja.</li>
+<li>Kronologi: Februari 1943 — <b>Unit Perancangan Tanah Melayu</b> dibentuk di London → Kertas Putih 6724 → <b>1 April 1946</b> — pelaksanaan Malayan Union di Tanah Melayu.</li>
+</ul>
+<h4>Ciri-ciri Perlembagaan Malayan Union</h4>
+<ul>
+<li><b>Kesatuan</b> — Negeri-negeri Melayu Bersekutu, Tidak Bersekutu dan Negeri-negeri Selat <b>kecuali Singapura</b> disatukan menjadi satu unit pentadbiran.</li>
+<li><b>Raja-raja Melayu</b> — sultan menjadi Ahli Majlis Raja-Raja yang <b>hanya membincangkan soal agama Islam dan adat istiadat Melayu</b>.</li>
+<li><b>Ketua Pentadbir</b> — diketuai <b>Gabenor British</b> yang dilantik oleh Raja England; Majlis Eksekutif dan Majlis Perundangan di bawah kawalan Gabenor.</li>
+<li><b>Kewarganegaraan</b> — prinsip <b>jus soli</b>; seluruh rakyat yang dilahirkan di Tanah Melayu dan Singapura diiktiraf warga Malayan Union.</li>
+</ul>
+<h4>British Mendapatkan Tandatangan Sultan</h4>
+<ul>
+<li>H.C. Willan merintis jalan; misi <b>Sir Harold MacMichael</b> mendapatkan tandatangan sultan (Okt–Dis 1945) — kebanyakan baginda <b>terpaksa/didesak</b> menurunkan tandatangan (cth: Sultan Kedah bertegas enggan tetapi MacMichael berjaya juga mendapatkan tandatangan).</li>
+</ul>
+<h4>Penentangan Raja-raja Melayu</h4>
+<ul>
+<li>Membawa kes Malayan Union ke <b>Mahkamah Tinggi England</b>; menghantar <b>surat bantahan ke London</b> (mendakwa diperdaya oleh MacMichael); menyokong Kongres Melayu; <b>memulaukan upacara pelantikan Gabenor Malayan Union</b> (Sir Edward Gent).</li>
+<li>Permaisuri Perak (Tuanku Permaisuri Kelsom) mengetuai barisan hadapan perarakan menentang Malayan Union di Kuala Kangsar (28 Mei 1946).</li>
+</ul>
+<h4>Penentangan Rakyat</h4>
+<ul>
+<li><b>Bantahan akhbar Melayu</b> (<i>Utusan Melayu</i>, <i>Majlis</i>, <i>Warta Negara</i>); <b>bantahan cendekiawan</b> (Dato' Onn Jaafar, Za'ba dll) dan <b>bantahan wanita</b> (Cikgu Zaharah Abdullah dll).</li>
+<li><b>Bantahan Persatuan Melayu</b> dan bantahan di negeri: Kelantan (10 ribu berhimpun di Kota Bharu), Kedah (ribuan berarak di Alor Setar), Johor (20 ribu berhimpun di Batu Pahat).</li>
+<li><b>Kongres Melayu (1–4 Mac 1946)</b> di Kelab Sultan Sulaiman, Kampung Baru, KL — penubuhan <b>United Malays National Organisation (UMNO)</b> untuk menentang Malayan Union; 11 Mei 1946 UMNO ditubuhkan di Istana Johor.</li>
+</ul>
+`},
+{t:"Penyerahan Sarawak kepada Kerajaan British & Reaksi Penduduk", badges:["keluar:SPM 2025"], c:`
+<h4>Faktor Penyerahan Sarawak</h4>
+<ul>
+<li><b>Masalah pewarisan takhta</b> — Vyner Brooke tidak mempunyai anak lelaki dan enggan melantik anak saudaranya, Anthony Brooke.</li>
+<li><b>Desakan kerajaan British</b> — Pejabat Tanah Jajahan mendesak Vyner Brooke memberikan kuasa lebih luas kepada British.</li>
+<li><b>Masalah kewangan</b> — ekonomi Sarawak terjejas akibat PD2; Vyner Brooke tidak mampu membangunkan semula negeri.</li>
+</ul>
+<h4>Proses Penyerahan</h4>
+<ul>
+<li>Vyner Brooke menghantar setiausaha peribadinya, <b>Gerard T. MacBryan</b> (menggunakan tekanan, desakan, pujukan dan sogokan) untuk mendapatkan persetujuan ketua tempatan.</li>
+<li>Majlis Negeri meluluskan Rang Undang-Undang Penyerahan (<b>Cession Bill</b>) — golongan propenyerahan menang dengan <b>19 undi berbanding 16</b>.</li>
+<li><b>1 Julai 1946</b> — Hari Penyerahan Sarawak diisytiharkan di Kuching; Sarawak disahkan sebagai tanah jajahan British.</li>
+</ul>
+<h4>Faktor & Bentuk Penentangan</h4>
+<ul>
+<li>Tindakan Vyner Brooke <b>bertentangan dengan Perlembagaan 1941</b> — melanggar <b>Prinsip Kelapan</b> yang menafikan hak rakyat Sarawak mendapatkan pemerintahan sendiri; mengetepikan surat wasiat Charles Brooke.</li>
+<li>Mengadakan <b>persidangan</b> (Johari Anang dan Sharkawi Osman); <b>demonstrasi</b> pertama 30 Oktober 1946; <b>meletakkan jawatan beramai-ramai</b> — 409 kakitangan kerajaan (2 April 1947) dan 56 pelajar Maktab Perguruan Melayu Sarawak sebagai bantahan terhadap Pekeliling No. 9.</li>
+<li><b>Bantahan golongan wanita</b> (kempen kesedaran ke rumah panjang); <b>akhbar <i>Utusan Sarawak</i></b>; <b>surat bantahan</b> (PPM, BPS, rayuan Anthony Brooke di Privy Council).</li>
+<li><b>Kumpulan Rukun 13</b> — ditubuhkan secara sulit dipimpin Awang Rambli, Morshidi Sidek dan Bujang Suntong untuk menghapuskan pegawai tinggi British di Sibu.</li>
+<li><b>Peristiwa Sungkit Berdarah</b> — pejuang kemerdekaan <b>Rosli Dhoby menikam Duncan Stewart</b> yang meninggal seminggu kemudian di Hospital Singapura (3 Disember 1949); gerakan antipenyerahan gagal tetapi membangkitkan nasionalisme penduduk tempatan.</li>
+</ul>
+`}
+]},
+{bab:"Bab 5", title:"Persekutuan Tanah Melayu 1948", topics:[
+{t:"Cadangan Jawatankuasa Kerja", badges:["keluar:SPM 2025","f1"], c:`
+<ul>
+<li>Jawatankuasa Kerja ditubuhkan pada <b>25 Julai 1946</b> untuk membincangkan asas <b>Perjanjian Persekutuan Tanah Melayu 1948</b>.</li>
+</ul>
+<h4>Ahli Jawatankuasa Kerja</h4>
+<ul>
+<li><b>Wakil Raja-raja Melayu</b> — Raja Kamaralzaman Raja Ngah Mansur, Dato' Hamzah Abdullah, Haji Mohamad Sheriff Osman, Dato' Nik Ahmad Kamil Mahmud.</li>
+<li><b>Wakil UMNO</b> — Dato' Onn Jaafar, Dato' Abdul Rahman Mohd Yassin, Haji Megat Yunus.</li>
+<li><b>Wakil kerajaan British</b> — A.T. Newboult, K.K. O'Connor, W.D. Godsall, Dr. W. Linehan, A. Williams, D.C. Watherston.</li>
+</ul>
+<h4>Cadangan Jawatankuasa Kerja</h4>
+<ul>
+<li>(a) <b>Menyatukan semua negeri Melayu</b> dalam satu pentadbiran dan dua buah Negeri-negeri Selat.</li>
+<li>(b) Memulihkan <b>kedudukan dan kedaulatan Raja-raja Melayu</b>.</li>
+<li>(c) Menjaga <b>kedudukan istimewa orang Melayu</b> dan <b>kepentingan sah kaum lain</b>.</li>
+<li>(d) Menubuhkan <b>Dewan Perundangan Negeri</b> bagi setiap negeri.</li>
+<li>(e) Mengenakan <b>syarat kewarganegaraan yang ketat</b>.</li>
+</ul>
+`},
+{t:"Perlembagaan Rakyat (PUTERA–AMCJA)", badges:["f1"], c:`
+<h4>Gerakan Nasionalis Melayu Radikal — PUTERA</h4>
+<ul>
+<li>Membidas kerajaan British kerana menjalankan perundingan secara tertutup dengan UMNO; bergabung membentuk <b>Pusat Tenaga Rakyat (PUTERA)</b>: <b>PKMM</b> (Dr. Burhanuddin al-Helmi), <b>API</b> (Ahmad Boestamam), <b>GERAM</b> (Aziz Ishak &amp; Abdul Samad Ismail), <b>Hizbul Muslimin</b> (Abu Bakar al-Baqir), <b>BATAS</b> (Musa Ahmad), <b>AWAS</b> (Shamsiah Fakeh).</li>
+</ul>
+<h4>Gabungan PUTERA–AMCJA</h4>
+<ul>
+<li>Golongan bukan Melayu menubuhkan <b>All Malaya Council of Joint Action (AMCJA)</b> dipengerusikan <b>Tan Cheng Lock</b> — terdiri daripada <b>PMFTU</b>, <b>MDU</b> (John Eber) dan <b>MIC</b> (John Thivy); membantah kerana Jawatankuasa Kerja <b>tidak mempunyai wakil bukan Melayu</b>.</li>
+<li>PUTERA dan AMCJA menganggap Perlembagaan Persekutuan <b>tidak demokratik, mengukuhkan British dan bersifat perkauman</b>.</li>
+</ul>
+<h4>Perlembagaan Rakyat (10 Perkara)</h4>
+<ul>
+<li>Antaranya: Tanah Melayu disatukan dengan Singapura; penubuhan Dewan Perundangan Pusat yang dipilih; kewarganegaraan sama bagi semua yang mencurahkan kesetiaan tidak berbelah bahagi; Raja-raja Melayu sebagai Raja Berperlembagaan; hal ehwal agama Islam dan adat istiadat Melayu diketuai orang Melayu melalui Majlis Khas; perhatian khas kepada kemajuan politik dan ekonomi orang Melayu; <b>bahasa Melayu sebagai bahasa kebangsaan dan bahasa rasmi tunggal</b>; kewarganegaraan dinamakan "Melayu"; warna merah dan putih dalam bendera kebangsaan.</li>
+<li>British <b>menolak Perlembagaan Rakyat</b> dan menerima Perjanjian Persekutuan Tanah Melayu; PUTERA–AMCJA menganjurkan <b>hartal</b> pada 20 September 1947 dan <b>Hari Hartal Se-Malaya pada 20 Oktober 1947</b> dengan sokongan Dewan Perniagaan Cina.</li>
+</ul>
+`},
+{t:"Faktor Penubuhan & Kesan Persekutuan Tanah Melayu 1948", badges:["f2"], c:`
+<div class="nota">Persekutuan Tanah Melayu ditubuhkan secara rasmi pada <b>1 Februari 1948</b> setelah Raja-raja Melayu menandatangani Perjanjian Persekutuan Tanah Melayu 1948.</div>
+<h4>Faktor Penubuhan</h4>
+<ul>
+<li><b>(a) Penentangan orang Melayu terhadap Malayan Union</b> — orang Melayu, Raja-raja Melayu, cendekiawan dan UMNO bergabung membantah kerana Malayan Union memberi kesan buruk kepada Raja-raja Melayu dan orang Melayu; Gammans menyatakan sekiranya British meneruskan Malayan Union, keadaan huru-hara akan berlaku.</li>
+<li><b>(b) Cadangan Raja-raja Melayu dan UMNO</b> — pertemuan dengan Malcolm MacDonald dan Sir Edward Gent di <b>Kuala Kangsar (27 Mei 1946)</b>; cadangan: penubuhan persekutuan <b>bertaraf naungan</b> dan bukannya tanah jajahan; perjanjian baharu menggantikan Malayan Union; jawatan <b>Pesuruhjaya Tinggi</b> menggantikan Gabenor; raja berkuasa dalam perundangan; perkataan "Negeri-negeri Melayu" dalam persekutuan baharu.</li>
+<li><b>(c) Sokongan pentadbir British</b> — konsep persekutuan dapat <b>mewujudkan keamanan, kestabilan dan kemajuan ekonomi</b>; disokong pegawai tinggi seperti Sir Edward Gent, Malcolm MacDonald, Sir Ralph Hone dan Gammans; British juga perlu melaksanakan <b>dasar dekolonisasi</b> yang disarankan PBB melalui Piagam Atlantik.</li>
+</ul>
+<h4>Kesan Penubuhan PTM 1948</h4>
+<ul>
+<li><b>Mengembalikan kedudukan Raja-raja Melayu</b> — <b>Majlis Raja-Raja</b> diwujudkan; Pesuruhjaya Tinggi memastikan raja dirujuk dalam bidang kuasa kerajaan Persekutuan.</li>
+<li><b>Menjaga kedudukan istimewa orang Melayu</b> serta mengiktiraf kepentingan sah kaum lain.</li>
+<li><b>Membuka ruang kewarganegaraan</b> kepada orang bukan Melayu; orang Melayu diiktiraf sebagai penduduk asal yang diberikan kedudukan istimewa.</li>
+<li><b>Mewujudkan kerjasama kaum</b> — penubuhan <b>Jawatankuasa Hubungan Antara Kaum (CLC)</b>; kebanyakan cadangan CLC dimasukkan ke dalam usul perundangan yang diluluskan Majlis Perundangan Persekutuan.</li>
+</ul>
+`}
+]},
+{bab:"Bab 6", title:"Ancaman Komunis dan Perisytiharan Darurat", topics:[
+{t:"PKM — Latar Belakang", badges:["f2"], c:`
+<ul>
+<li><b>Komunisme</b> ialah ideologi yang diasaskan oleh <b>Karl Marx dan Friedrich Engels</b> — fahaman politik yang menjadikan ekonomi dan barang pengguna sebagai milik negara.</li>
+</ul>
+<h4>Kemasukan Pengaruh Komunis</h4>
+<ul>
+<li><b>Dari China</b> — dibawa masuk sejak awal 1920-an <b>melalui cawangan Parti Kuomintang (KMT)</b>; Main School bergerak dalam kalangan orang Hailam di bawah arahan Parti Komunis China; Comintern (berpusat di Moscow) mengarahkan penubuhan <b>Parti Komunis Nanyang (PKN) 1928</b> tetapi gagal → mendorong penubuhan <b>Parti Komunis Malaya (PKM)</b>.</li>
+<li><b>Dari Indonesia</b> — 1920, beberapa pemimpin komunis Indonesia menyebarkan fahaman di Seberang Perai, Pulau Pinang, Perak Utara dan Kedah; <b>kegagalan Partai Komunis Indonesia (PKI)</b> menguasai Pulau Jawa (1926) menyebabkannya membuka cawangan di Tanah Melayu tetapi tidak mendapat sambutan kerana menggunakan kekerasan.</li>
+</ul>
+<h4>Penubuhan & Perkembangan PKM</h4>
+<ul>
+<li>PKM ditubuhkan di <b>Kuala Pilah pada 30 April 1930</b>; bergerak melalui kesatuan sekerja, pertubuhan, penerbitan akhbar dan sekolah Cina.</li>
+<li>1941–1945: menjalinkan kerjasama dengan British memerangi Jepun — membentuk <b>MPAJA / Bintang Tiga (1942)</b> dan menerima bantuan senjata, latihan, kewangan dan perubatan daripada British.</li>
+<li>Selepas kekalahan Jepun, Bintang Tiga melakukan kekacauan, kekejaman dan pembunuhan (kekosongan politik ± <b>14 hari</b>); tindak balas orang Melayu — <b>Gerakan Fi-Sabilillah</b>.</li>
+<li>MPAJA dibubarkan 1 Disember 1945; PKM menyusup dalam kesatuan sekerja (<b>PMFTU</b>); Disember 1947–Mei 1948 berjaya menguasai <b>335 kesatuan sekerja</b> serta menyusup dalam PKMM, MDU dan PUTERA–AMCJA; British meluluskan <b>Trade Union Ordinance No. 9 of 1948</b> dan akhirnya <b>mengharamkan PKM</b>.</li>
+</ul>
+`},
+{t:"Tindakan Komunis & Perisytiharan Darurat", badges:[], c:`
+<h4>Perisytiharan Darurat</h4>
+<ul>
+<li>Berikutan peristiwa komunis <b>membunuh tiga orang pengurus ladang Eropah di Sungai Siput, Perak</b>, Sir Edward Gent (Pesuruhjaya Tinggi British) mengisytiharkan darurat; Undang-Undang Darurat dilaksanakan di kawasan tertentu di Perak dan Johor.</li>
+<li>Pada <b>17 Jun 1948</b> diperluas di seluruh negeri Perak dan Johor; berkuat kuasa di <b>seluruh Tanah Melayu pada 18 Jun 1948</b>.</li>
+</ul>
+<h4>Tindakan Komunis (mencetuskan huru-hara agar penduduk hilang keyakinan terhadap British)</h4>
+<ul>
+<li><b>(a) Melumpuhkan ekonomi</b> — serangan terhadap ladang getah dan <b>80 lombong bijih timah</b> di Perak, Selangor dan Negeri Sembilan; merosakkan pokok getah, kilang estet, rumah asap, rumah kongsi, kedai dan sekolah serta membunuh pekerja.</li>
+<li><b>(b) Merosakkan infrastruktur</b> — sabotaj kemudahan asas: mengebom, merosakkan dan mengalihkan landasan kereta api, menembak dan membakar kenderaan, mensabotaj telefon dan telegraf; menyerang pekerja awam.</li>
+<li><b>(c) Mengancam keselamatan rakyat</b> — mengugut, mensabotaj, menyerang, melakukan kekejaman, menculik, merampas, membakar harta benda dan membunuh penduduk yang enggan bekerjasama.</li>
+<li><b>(d) Mengancam pasukan keselamatan</b> — menyasarkan pasukan keselamatan dan menyerang balai polis untuk menunjukkan ketidakupayaan kerajaan melindungi keselamatan penduduk.</li>
+</ul>
+`},
+{t:"Kesan Zaman Darurat terhadap Negara Kita", badges:["f2"], c:`
+<h4>Aspek Politik</h4>
+<ul>
+<li><b>Peningkatan jumlah warganegara</b> — menunjukkan pengorbanan orang Melayu terhadap kaum lain bagi mewujudkan perpaduan rakyat.</li>
+<li><b>Penubuhan Malayan Chinese Association (MCA)</b> untuk menawan hati penduduk Cina ke arah parti politik berorientasikan tempatan.</li>
+<li>Kemenangan <b>Parti Perikatan dalam Pilihan Raya Umum 1955</b> memberi keyakinan kepada British bahawa komunis dapat ditewaskan melalui perpaduan — akhirnya <b>memberikan kemerdekaan</b> kepada Persekutuan Tanah Melayu.</li>
+</ul>
+<h4>Aspek Sosioekonomi</h4>
+<ul>
+<li>Darurat menjejaskan ekonomi dan <b>meningkatkan kos perbelanjaan</b> untuk menangani ancaman komunis.</li>
+<li>Rakyat <b>menghadapi penderitaan dan kesengsaraan</b> — diugut, tidak dapat menjalankan kegiatan harian dan bekerja, dikenakan perintah berkurung dan catuan bekalan makanan; harga barang melambung tinggi.</li>
+<li>Pengasingan kehidupan penduduk <b>Kampung Baru</b> dengan petempatan lain menyebabkan <b>hubungan antara kaum semakin renggang</b>.</li>
+</ul>
+<h4>Penamatan Darurat</h4>
+<ul>
+<li>Tempoh darurat selama <b>12 tahun</b> yang menyebabkan kesengsaraan dan kesulitan kepada penduduk tempatan berjaya <b>ditamatkan pada 31 Julai 1960</b>.</li>
+</ul>
+`}
+]}
+]},
+{tajuk:"11", label:"Tajuk 11", babs:[
+{bab:"Bab 7", title:"Usaha ke Arah Kemerdekaan", topics:[
+{t:"Jawatankuasa Hubungan Antara Kaum (CLC)", badges:["keluar:SPMU 2025","f1"], c:`
+<ul>
+<li>British memberikan mesej bahawa kemerdekaan hanya akan diberikan apabila <b>kerjasama antara kaum</b> Melayu, Cina dan India dapat diwujudkan.</li>
+<li>Dikenali <b>Communities Liaison Committee (CLC)</b> dengan moto <b>"Kesamaan dan Keadilan untuk Penduduk Tanah Melayu"</b>; ditubuhkan pada <b>Januari 1949</b> — menghimpunkan pemimpin utama masyarakat pelbagai kaum.</li>
+<li><b>Penasihat</b>: Malcolm MacDonald (Gabenor Jeneral British); <b>Pengerusi</b>: E.E.C. Thuraisingham (wakil orang Ceylon); wakil Melayu (Dato' Onn Jaafar, Dato' Panglima Bukit Gantang dll), wakil Cina (Tan Cheng Lock dll) dan ahli lain.</li>
+<li><b>Objektif</b>: (a) mengkaji hubungan kaum secara mendalam, (b) mewujudkan keadaan harmoni dan muhibah, (c) membetulkan keadaan politik, ekonomi dan sosial supaya wujud pembahagian yang adil.</li>
+</ul>
+<h4>Peranan CLC ke Arah Perpaduan Kaum</h4>
+<ul>
+<li><b>Politik</b> — mencadangkan peralihan ke arah berkerajaan sendiri dengan memberikan <b>pengalaman pilihan raya secara berperingkat</b>; pilihan raya diadakan pada peringkat majlis bandaran, majlis negeri dan Majlis Perundangan Persekutuan.</li>
+<li><b>Kedudukan istimewa orang Melayu</b> — bersetuju orang Melayu wajar mempunyai kedudukan istimewa; kedudukan orang Melayu diperakui dan kepentingan sah kaum lain diiktiraf.</li>
+<li><b>Kedudukan ekonomi orang Melayu</b> — mencadangkan <b>penubuhan agensi</b> untuk meningkatkan ekonomi dan pendidikan orang Melayu; bantuan ekonomi dan kemajuan luar bandar.</li>
+<li><b>Kewarganegaraan bukan Melayu</b> — bersetuju kewarganegaraan kepada kaum bukan Melayu penting bagi memupuk taat setia; <b>syarat kewarganegaraan dilonggarkan</b>, melahirkan semangat patriotik dan tanggungjawab kepada negara.</li>
+<li><b>Pendidikan</b> — mencadangkan <b>sistem pendidikan yang seragam</b> untuk memupuk kesetiaan dan perpaduan kaum; penubuhan jawatankuasa pendidikan.</li>
+</ul>
+`},
+{t:"Penubuhan Parti-parti Politik", badges:["f1"], c:`
+<h4>Parti Politik 1940-an</h4>
+<table>
+<tr><th>Parti</th><th>Tarikh / Pemimpin</th><th>Perjuangan</th></tr>
+<tr><td><b>PKMM</b></td><td>Okt 1945 · Dr. Burhanuddin al-Helmi, Ishak Haji Muhammad, Ahmad Boestamam</td><td>Kesedaran politik orang Melayu; perpaduan kaum; kemerdekaan &amp; Melayu Raya</td></tr>
+<tr><td><b>PKMS</b></td><td>1946 · Datu Patinggi Abang Haji Abdillah dll</td><td>Kesetiaan &amp; perpaduan kaum; menentang penyerahan Sarawak</td></tr>
+<tr><td><b>API</b></td><td>Feb 1946 · Ahmad Boestamam</td><td>Slogan "Merdeka dengan Darah"; menggembleng tenaga pemuda</td></tr>
+<tr><td><b>PPM</b></td><td>Mac 1946 · Mohd Sirat Yaman, Awang Rambli, Rosli Dhoby, Morshidi Sidek</td><td>Menentang penjajahan British; kemerdekaan Sarawak</td></tr>
+<tr><td><b>UMNO</b></td><td>Mei 1946 · Dato' Onn Jaafar, Tunku Abdul Rahman</td><td>Menentang Malayan Union; kerjasama dengan kaum lain untuk kemerdekaan</td></tr>
+<tr><td><b>PKML</b></td><td>Jun 1946 · Tengku Noordin, Zakaria Gunn</td><td>Kemajuan sosioekonomi; menuntut Sabah dimerdekakan</td></tr>
+<tr><td><b>MIC</b></td><td>Ogos 1946 · John Thivy, K.L. Devasar</td><td>Menjaga kepentingan orang India; kemajuan politik bersama kaum lain</td></tr>
+<tr><td><b>BARIP</b></td><td>Dis 1946 · Mandur Syarif dll</td><td>Menyatukan anak negeri; menuntut keadilan daripada British</td></tr>
+<tr><td><b>BPS</b></td><td>Jun 1947 · Abang Mohd. Kassim Taha, Ahmad Zaidi Adruce</td><td>Kepentingan bumiputera ke arah berkerajaan sendiri; menentang penyerahan Sarawak</td></tr>
+<tr><td><b>MCA</b></td><td>Feb 1949 · Tan Cheng Lock, Yong Shook Lin, H.S. Lee</td><td>Memelihara kepentingan kaum Cina; bekerjasama menentang komunis</td></tr>
+</table>
+<h4>Parti Politik 1950-an</h4>
+<table>
+<tr><th>Parti</th><th>Tarikh / Pemimpin</th><th>Perjuangan</th></tr>
+<tr><td><b>IMP</b></td><td>Sept 1951 · Dato' Onn Jaafar, Tan Cheng Lock</td><td>Menyatukan rakyat pelbagai kaum; kerjasama kaum ke arah kemerdekaan</td></tr>
+<tr><td><b>PAS</b></td><td>Nov 1951 · Haji Ahmad Fuad Hassan, Dr. Burhanuddin al-Helmi</td><td>Kemerdekaan penuh; penyatuan pentadbiran Islam di negeri Melayu</td></tr>
+<tr><td><b>PPP</b></td><td>Jan 1953 · Dr. S. Kanapathippilai, Dr. R. Seenivasagam</td><td>Hak sama untuk semua kaum; keadilan sosioekonomi berasaskan demokrasi berparlimen</td></tr>
+<tr><td><b>Parti Negara</b></td><td>Feb 1954 · Dato' Onn Jaafar dll</td><td>Kemerdekaan dengan kerjasama semua kaum; satu parti bagi semua rakyat</td></tr>
+</table>
+<h4>Kerjasama Politik ke Arah Kemerdekaan</h4>
+<ul>
+<li><b>Pakatan PUTERA–AMCJA</b> (Dis 1947) — perintis kerjasama politik antara kaum; melahirkan Manifesto Perlembagaan Rakyat.</li>
+<li><b>Persidangan Kebangsaan</b> (Feb 1954) — diketuai Dato' Panglima Bukit Gantang; membincangkan gabungan parti politik kebangsaan yang bersatu.</li>
+<li><b>Konvensyen Kebangsaan</b> (Ogos 1954) — dianjurkan UMNO (Tunku Abdul Rahman) dan MCA (Tan Cheng Lock); meluluskan resolusi mendesak British mengadakan pilihan raya Persekutuan.</li>
+<li><b>Pembentukan Parti Perikatan</b> — Oktober 1954, <b>MIC menyertai UMNO dan MCA</b> membentuk Parti Perikatan; menggunakan <b>logo kapal layar</b> yang melambangkan kesediaan menempuh cabaran bagi mencapai kemerdekaan.</li>
+</ul>
+`}
+]},
+{bab:"Bab 8", title:"Pilihan Raya", topics:[
+{t:"Perkembangan Pilihan Raya di Persekutuan Tanah Melayu", badges:[], c:`
+<ul>
+<li>Pilihan raya menjadi <b>asas berkerajaan sendiri</b> dan peluang kepada rakyat memilih wakil atau parti yang akan membentuk kerajaan; berperingkat — majlis perbandaran → negeri → Majlis Perundangan Persekutuan 1955.</li>
+<li>Diadakan selaras peruntukan Perjanjian Persekutuan Tanah Melayu 1948; <b>Ordinan Pilihan Raya Pihak Berkuasa Tempatan 1950</b> memberikan kuasa kepada majlis tempatan untuk mengadakan pilihan raya.</li>
+</ul>
+<h4>Pilihan Raya Majlis Perbandaran</h4>
+<ul>
+<li><b>George Town, Pulau Pinang (1951)</b> — memilih sembilan ahli Pesuruhjaya Perbandaran.</li>
+<li><b>Kuala Lumpur (Februari 1952)</b> — merebut 12 kerusi; <b>UMNO bahagian KL dan MCA bahagian Selangor bekerjasama dan bergabung sebagai Perikatan</b>.</li>
+<li>Peringkat bandar lain: Johor Bahru, Ipoh, Alor Setar, Melaka dan Seremban — kerjasama UMNO-MCA mendapat kemenangan.</li>
+<li><b>Pilihan raya peringkat negeri (1954)</b> — kemenangan Perikatan UMNO-MCA dengan <b>226 kerusi daripada 268 kerusi</b>.</li>
+</ul>
+<h4>Pilihan Raya Awal di Sarawak dan Sabah</h4>
+<ul>
+<li>Sarawak: 1956 — <b>Kuching Municipal Council (KMC)</b>, sembilan kawasan (William Tan pengerusi pertama); 1957 — <b>Sibu Urban District Council (SUDC)</b>.</li>
+<li>Sabah: <b>16 Disember 1962</b> — pilihan raya tempatan pertama di bawah <b>Local Government Elections Ordinance</b> untuk 137 kawasan; 202 calon bertanding; calon di 53 kawasan menang tanpa bertanding.</li>
+</ul>
+`},
+{t:"Pilihan Raya Umum Pertama & Majlis Perundangan Persekutuan (MPP)", badges:["f1"], c:`
+<h4>Rundingan Sebelum Pilihan Raya Umum</h4>
+<ul>
+<li><b>1 Februari 1954</b> — Jawatankuasa Pilihan Raya (46 ahli) dibentuk untuk mengkaji hal ehwal pilihan raya dan mengeluarkan dua bentuk penyata susunan MPP.</li>
+<li><b>21 April 1954</b> — Tunku Abdul Rahman bersama Tan Cheng Lock, T.H. Tan dan Dato' Abdul Razak Hussein <b>berangkat ke London</b> menyatakan hasrat menentukan <b>tiga perlima bilangan anggota MPP</b> dipilih melalui pilihan raya; rundingan dengan <b>Oliver Lyttelton gagal</b>.</li>
+<li>Awal Julai 1954 — persetujuan dicapai: <b>52 orang ahli MPP dipilih melalui pilihan raya</b>; 18–19 Ogos 1954 — Rang Undang-Undang Pilihan Raya Persekutuan diluluskan.</li>
+</ul>
+<h4>Proses Pilihan Raya MPP 1955</h4>
+<ul>
+<li>26 April 1954 — penubuhan <b>Suruhanjaya Penentuan Sempadan Kawasan</b>; berjaya membentuk <b>52 kawasan pilihan raya</b> → pendaftaran pengundi mulai 18 Oktober 1954 → penamaan calon 15 Jun 1955 → <b>kempen selama 45 hari</b> → <b>mengundi pada 27 Julai 1955</b> → pengiraan undi dan pengumuman keputusan.</li>
+<li><b>Syarat pengundi</b>: warganegara PTM; berumur 21 tahun ke atas; tinggal di PTM dalam tempoh enam bulan terdahulu. <b>Syarat calon</b>: warganegara PTM; 21 tahun ke atas; tinggal di PTM 12 bulan sebelum penamaan calon; berpengetahuan dalam bahasa Inggeris dan bahasa Melayu.</li>
+</ul>
+<h4>Penubuhan Majlis Perundangan Persekutuan</h4>
+<ul>
+<li>Parti Perikatan <b>membentuk Kerajaan Persekutuan</b> lantaran kemenangan besar dalam Pilihan Raya 1955; <b>Tunku Abdul Rahman dilantik sebagai Ketua Menteri pertama</b>.</li>
+<li>MPP berperanan <b>menggubal undang-undang pentadbiran</b>; keanggotaannya berubah daripada <b>77 kepada 100 ahli</b>.</li>
+<li>Kesan: Tunku mengambil alih tugas pentadbiran daripada Pesuruhjaya Tinggi British; pertukaran berlaku secara berperingkat; kuasa pegawai British beransur-ansur dipindahkan kepada rakyat tempatan dan <b>Sistem Ahli dimansuhkan</b>.</li>
+</ul>
+`},
+{t:"Peranan Kabinet Pertama Persekutuan Tanah Melayu", badges:["keluar:SPM 2025","f1"], c:`
+<ul>
+<li>Tunku Abdul Rahman dilantik menjadi Ketua Menteri yang berkuasa <b>menubuhkan kabinet sendiri</b> bagi melancarkan pentadbiran negara.</li>
+<li>1955 — kabinet <b>dibarisi 10 orang Menteri</b> dan dianggotai <b>tiga pegawai British</b> yang memegang portfolio Setiausaha Kewangan, Setiausaha Hal Ehwal Ekonomi dan Setiausaha Pertahanan.</li>
+<li><b>4 Ogos 1955</b> — kesemua Jemaah Menteri diumumkan rasmi oleh <b>Sir Donald MacGillivray</b>, Pesuruhjaya Tinggi British di King's House setelah diperkenankan oleh Raja-raja Melayu.</li>
+</ul>
+<h4>Peranan Kabinet Pertama</h4>
+<ul>
+<li>Membincangkan <b>soal kewangan dan keperluan orang tempatan</b> dalam perkhidmatan awam.</li>
+<li>Menyambung sistem yang diguna pakai dalam Majlis Mesyuarat Persekutuan yang berasaskan <b>Model Westminster</b>.</li>
+<li><b>Mengurangkan kuasa pentadbiran British</b>; meminta <b>Kuasa Veto Pesuruhjaya Tinggi dibatalkan</b>.</li>
+<li>Membincangkan <b>isu keselamatan dalam negeri dan pertahanan</b>.</li>
+</ul>
+`}
+]},
+{bab:"Bab 9", title:"Perlembagaan Persekutuan Tanah Melayu 1957", topics:[
+{t:"Usaha Rundingan Kemerdekaan — Wakil & Perjalanan", badges:["keluar:SPMU 2025","f1"], c:`
+<h4>Latar Belakang</h4>
+<ul>
+<li>Beberapa negara seperti <b>Mesir, India, Burma dan Filipina</b> berjaya membebaskan diri daripada penjajahan selepas PD2; <b>Pilihan Raya Umum 1955</b> menjadi asas pembentukan perlembagaan ke arah berkerajaan sendiri.</li>
+<li>Misi rundingan di London membincangkan: (a) hal keselamatan, (b) hubungan British–Tanah Melayu, (c) perlembagaan negara yang merdeka; mendapat <b>sokongan segenap kaum</b> tanpa mengira ideologi parti politik.</li>
+</ul>
+<h4>Rombongan Rundingan Kemerdekaan ke London</h4>
+<ul>
+<li><b>Wakil Raja-raja Melayu</b>: Dato' Haji Wahab Abd Aziz, Encik Abdul Aziz Abdul Majid, Dato' Mohamad Seth Mohammad Said, Dato' Nik Ahmad Kamil Haji Mahmood.</li>
+<li><b>Wakil Parti Perikatan</b>: Tunku Abdul Rahman, Dato' Abdul Razak Hussein, H.S. Lee, Dr. Ismail Abdul Rahman.</li>
+</ul>
+<h4>Perjalanan Rombongan</h4>
+<ul>
+<li>Tunku Abdul Rahman <b>berangkat dari Kuala Lumpur ke Singapura</b> menaiki kapal terbang → <b>1 Januari 1956</b>, rombongan <b>menaiki kapal laut M.V. Asia</b> dari Pelabuhan Tanjung Pagar, Singapura → <b>singgah di Karachi, Pakistan</b> kemudian menaiki kapal terbang → <b>tiba di London pada 14 Januari 1956</b>.</li>
+<li>Rundingan kemerdekaan berlangsung dari <b>18 Januari 1956 hingga 6 Februari 1956 di Lancaster House, London</b>.</li>
+</ul>
+<h4>Perkara yang Dirundingkan dan Disepakati</h4>
+<ul>
+<li><b>Pihak British</b>: Ahli Majlis Eksekutif (selain Ketua Setiausaha dan Peguam Negara) dilantik oleh Pesuruhjaya Tinggi dengan nasihat Ketua Menteri; ganti rugi kepada pegawai British yang diberhentikan; <b>Perjanjian Pertahanan dan Bantuan Bersama</b>; bantuan pertahanan British dan Komanwel.</li>
+<li><b>Perwakilan Tanah Melayu</b>: menghapuskan jawatan Setiausaha Kewangan digantikan <b>Menteri Kewangan</b>; Menteri Hal Ehwal Ekonomi dan <b>Menteri Pertahanan daripada rakyat PTM</b>; menuntut <b>tarikh kemerdekaan tidak lewat daripada 31 Ogos 1957</b>; berunding isu Suruhanjaya Perlembagaan, kewangan, keselamatan dalam negeri dan perkhidmatan awam.</li>
+</ul>
+`},
+{t:"Peranan Suruhanjaya Perlembagaan PTM (Suruhanjaya Reid)", badges:["f2"], c:`
+<ul>
+<li><b>8 Mac 1956</b> — setelah persetujuan di London dan perkenan Raja-raja Melayu, British mengumumkan pembentukan <b>Suruhanjaya Perlembagaan Persekutuan Tanah Melayu (Suruhanjaya Reid)</b>; memulakan tugas pada akhir Jun 1956 untuk <b>membincangkan, menyusun dan merangka</b> Perlembagaan PTM yang merdeka.</li>
+<li><b>Anggota</b>: Lord Reid, Sir William Ivor Jennings, Sir William Mckell, Hakim B. Malik dan Hakim Abdul Hamid.</li>
+</ul>
+<h4>Terma Rujukan Suruhanjaya</h4>
+<ul>
+<li>(a) Memeriksa <b>aturan perlembagaan yang wujud di seluruh Tanah Melayu</b> dengan mengambil kira kedudukan Ratu England dan Raja-raja Melayu.</li>
+<li>(b) Perlembagaan Persekutuan sebagai unit tunggal, bebas dan berkerajaan sendiri berdasarkan <b>Demokrasi Berparlimen</b> dengan dua Dewan Perundangan.</li>
+<li>(c) Mewujudkan <b>kerajaan pusat yang kuat</b> dengan kerajaan negeri juga mempunyai autonomi tertentu.</li>
+<li>(d) <b>Melindungi kedudukan Raja-raja Melayu</b> sebagai Raja Berperlembagaan di negeri masing-masing.</li>
+<li>(e) Mencadangkan jawatan ketua negara, iaitu <b>Yang di-Pertuan Besar</b> (kemudiannya dikenali sebagai Yang di-Pertuan Agong).</li>
+<li>(f) Mengadakan <b>satu bentuk kewarganegaraan</b> bagi Persekutuan Tanah Melayu.</li>
+<li>(g) Menjaga <b>kedudukan istimewa orang Melayu</b> dan <b>kepentingan sah kaum lain</b>.</li>
+</ul>
+<h4>Gerak Kerja Suruhanjaya</h4>
+<ul>
+<li>Meminta cadangan daripada semua penduduk secara bertulis atau lisan — sebanyak <b>131 memorandum</b> diterima daripada Raja-raja Melayu, parti politik, badan awam dan orang perseorangan.</li>
+<li><b>Memorandum Raja-raja Melayu</b>: ketua negara dikenali <b>Yang di-Pertuan Agong</b>, dipilih oleh Raja-raja Melayu berdasarkan kekananan dengan tempoh jawatan <b>lima tahun</b>; Raja-raja Melayu melindungi kedudukan istimewa orang Melayu dan kepentingan sah kaum lain.</li>
+<li>Draf perlembagaan mengandungi: sistem kerajaan Persekutuan diteruskan; kewarganegaraan berasaskan <b>jus soli</b>; kedudukan istimewa orang Melayu diteruskan; konsep <b>Raja Berperlembagaan</b>; parlimen dengan dua Majlis Mesyuarat — <b>Dewan Negara dan Dewan Rakyat</b>.</li>
+<li>Draf dibentangkan dan dibahaskan di Majlis Perundangan Persekutuan (10–11 Julai 1957); diluluskan Parlimen British dan Majlis Perundangan Persekutuan pada <b>27 Ogos 1957</b>; Perlembagaan PTM 1957 <b>berkuat kuasa rasmi pada 31 Ogos 1957</b>.</li>
+</ul>
+`},
+{t:"Perjanjian Persekutuan Tanah Melayu 1957", badges:["f2"], c:`
+<ul>
+<li>Ditandatangani pada <b>5 Ogos 1957</b> antara Raja-raja Melayu dengan <b>Sir Donald MacGillivray</b> (wakil Queen Elizabeth II) di <b>King's House, Kuala Lumpur</b>; menjadi <b>asas pembentukan Perlembagaan Persekutuan Tanah Melayu 1957</b>.</li>
+</ul>
+<h4>Inti Pati Perjanjian PTM 1957</h4>
+<ul>
+<li><b>Pengamalan Raja Berperlembagaan dan sistem Demokrasi Berparlimen</b> — pemilihan seorang raja sebagai <b>Yang di-Pertuan Agong</b> yang dilantik dalam kalangan Raja Melayu setiap lima tahun.</li>
+<li><b>Kewarganegaraan</b> — setiap individu yang dilahirkan dalam Persekutuan pada atau selepas hari merdeka menjadi warganegara melalui tiga cara: (a) penguatkuasaan undang-undang, (b) memohon didaftarkan sebagai rakyat, (c) memohon menukar kewarganegaraan atau naturalisasi.</li>
+<li><b>Kedudukan istimewa orang Melayu dan kepentingan sah kaum lain</b> — semua rakyat mempunyai hak serta kewajipan yang sama tetapi rakyat berketurunan Melayu diberikan beberapa keutamaan sebagai rakyat asal Tanah Melayu; hak masyarakat lain tetap dipelihara dan dilindungi.</li>
+<li><b>Kedudukan agama Islam</b> — agama Islam sebagai <b>agama Persekutuan</b> dan agama lain boleh diamalkan dengan aman dan damai.</li>
+<li><b>Kedudukan bahasa Melayu</b> — bahasa Melayu diiktiraf sebagai <b>bahasa kebangsaan</b> serta bahasa pengantar dan bahasa komunikasi.</li>
+</ul>
+`}
+]},
+{bab:"Bab 10", title:"Pemasyhuran Kemerdekaan", topics:[
+{t:"Pengertian Merdeka & Kemerdekaan", badges:["f1"], c:`
+<table>
+<tr><th>Istilah</th><th>Maksud</th></tr>
+<tr><td><b>Merdeka</b></td><td>Bebas daripada sebarang cengkaman kuasa asing · Bebas menentukan pemerintahan dan hala tuju negara</td></tr>
+<tr><td><b>Kemerdekaan</b></td><td>Bebas daripada penjajahan, kurungan atau naungan</td></tr>
+</table>
+<h4>Takrif Kemerdekaan daripada Tokoh</h4>
+<ul>
+<li><b>Sayyid Jamal al-Din al-Afghani</b> — perjuangan menghadapi penjajah disertai semangat kebangsaan (jinsiyyah) dan cinta akan tanah air yang merdeka (wataniyyah); rakyat bersatu padu mempertahankan maruah diri, bangsa, agama dan negara.</li>
+<li><b>Rashid Rida</b> — kedaulatan dan kekuatan negara untuk membebaskan diri daripada penjajah Barat; menghidupkan sistem khalifah dan menghapuskan ikatan perkauman.</li>
+<li><b>Mahatma Gandhi</b> — merangkumi politik, ekonomi dan moral; setiap negara berhak menguruskan negaranya sendiri.</li>
+<li><b>Nelson Mandela</b> — kebebasan bukan hanya pertempuran melawan kumpulan atau warna kulit, tetapi terhadap sistem yang menindas; bebas daripada perhambaan, kemiskinan dan penderitaan.</li>
+<li><b>Soekarno</b> — bebas selama-lamanya merangkumi kebebasan berfikir dan bertindak daripada politik penindasan dan rejim autokratik.</li>
+<li><b>Tunku Abdul Rahman</b> — ibarat tempat perhentian dalam perjalanan yang jauh bagi mewujudkan negara baharu yang berdaulat.</li>
+<li><b>Tun Temenggong Jugah anak Barieng</b> — keselamatan negeri lebih terjamin dan kuat serta dapat mengatasi ancaman komunis.</li>
+<li><b>Tun Fuad Stephens</b> — keselamatan sosial Borneo Utara dan penduduk peribumi serta generasi seterusnya terjamin.</li>
+<li><b>Tun Dr. Mahathir Mohamad</b> — menghayati semangat jiwa merdeka dengan menyayangi negara sepenuh hati dan sanggup berkorban dengan apa-apa cara sekalipun.</li>
+</ul>
+`},
+{t:"Persediaan Menyambut Pemasyhuran Kemerdekaan & Detik Bersejarah", badges:["f2"], c:`
+<h4>Jawatankuasa Persediaan Fizikal</h4>
+<ul>
+<li>Prasarana disediakan — <b>pembinaan sebuah stadium</b> untuk meraikan kemerdekaan dan <b>istana</b> untuk Yang di-Pertuan Agong.</li>
+<li><b>Lagu kebangsaan</b> — Jawatankuasa Pemilihan Lagu Kebangsaan dibentuk; lagu <b>Negaraku</b> berasal daripada lagu <b>Terang Bulan</b> (lagu negeri Perak); liriknya ditulis oleh <b>Saiful Bahari</b>.</li>
+<li><b>Bendera Persekutuan Tanah Melayu</b> yang direka bentuk oleh <b>Mohamed Hamzah</b> dijadikan bendera kebangsaan (mula dikibarkan rasmi 26 Mei 1950).</li>
+<li>Penggunaan <b>Jata Negara</b> diperkenankan Raja-raja Melayu pada <b>30 Mei 1957</b>; <b>bunga raya</b> dipilih Tunku Abdul Rahman sebagai bunga kebangsaan berdasarkan pendapat rakyat.</li>
+</ul>
+<h4>Jawatankuasa Sambutan</h4>
+<ul>
+<li>Memeriahkan sambutan di peringkat ibu kota dan negeri; pakaian khas ilham Tunku — <b>"baju muskat"</b> (dari Kedah) lengkap dengan seluar satin hitam, bersongket, bersamping dan tengkolok untuk menteri.</li>
+<li><b>Kursus khas protokol</b> selama 3 hari melibatkan 300 pegawai kerajaan; semua pegawai dan kakitangan kerajaan <b>diberikan gaji seminggu lebih awal</b>.</li>
+</ul>
+<h4>Detik 12:00 Tengah Malam — Padang Kelab Selangor (30 Ogos 1957)</h4>
+<ul>
+<li>11:58 malam — semua lampu dipadamkan; <b>12:00 tengah malam</b> — lampu dipasang semula, laungan "Merdeka" oleh orang ramai.</li>
+<li>Bendera <b>Union Jack diturunkan oleh Tahir Abdul Majid</b> diiringi lagu <i>God Save The Queen</i> menandakan berakhirnya pentadbiran British; <b>bendera Persekutuan Tanah Melayu dinaikkan</b> diiringi lagu <b>Negaraku</b> buat kali pertama; sorakan "Merdeka" dilaungkan <b>7 kali</b> dan Tunku memberikan tabik hormat.</li>
+<li>Pasukan Pemuda Perikatan membawa dulang berisi rantai emas dengan Pingat Emas berukir peta Semenanjung — gelaran <b>"Bapa Kemerdekaan Tanah Air"</b> diberikan kepada Tunku.</li>
+</ul>
+<h4>Peristiwa Bersejarah di Stadium Merdeka (31 Ogos 1957)</h4>
+<ul>
+<li>Kira-kira <b>20 ribu orang</b> membanjiri stadium seawal pukul 6:00 pagi walaupun hujan turun.</li>
+<li>8:15 pagi — <b>Duke of Gloucester</b> mewakili kerajaan British menyerahkan <b>Surat Perlembagaan Serahan Kuasa</b> kepada Tunku Abdul Rahman.</li>
+<li>Tunku melaungkan <b>"MERDEKA" sebanyak tujuh kali</b>; laungan azan oleh <b>Ustaz Hassan Azhari</b> menandakan rasa kesyukuran; bendera PTM dinaikkan diiringi lagu Negaraku dan <b>101 das tembakan</b> dilepaskan.</li>
+<li>11:00 pagi — <b>Istiadat Mengangkat Sumpah Yang di-Pertuan Agong</b> di Balairong Seri, Istana Negara, disusuli pelantikan Perdana Menteri, Ahli Jemaah Menteri, Hakim Besar serta Gabenor Pulau Pinang dan Melaka.</li>
+</ul>
+`},
+{t:"Prinsip Kedaulatan Persekutuan Tanah Melayu", badges:["f1"], c:`
+<div class="nota">Kedaulatan merujuk <b>kuasa tertinggi</b> yang menentukan sesebuah negara <b>bebas daripada kongkongan kuasa luar</b>.</div>
+<h4>Aspek Kedaulatan</h4>
+<ul>
+<li><b>Wilayah pengaruh</b> — kawasan yang mempunyai <b>sempadan</b> untuk membentuk PTM; terdiri daripada Perlis, Kedah, Perak, Pulau Pinang, Selangor, Negeri Sembilan, Melaka, Pahang, Johor, Kelantan dan Terengganu; setiap negeri berdaulat diketuai oleh <b>Sultan atau Raja, Yang di-Pertuan Besar atau Yang Dipertua Negeri</b>.</li>
+<li><b>Kerajaan</b> — institusi yang bertanggungjawab <b>mengurus dan mentadbir negara</b>; terbahagi kepada tiga komponen utama: <b>Badan Perundangan, Badan Eksekutif dan Badan Kehakiman</b>; dalam amalan demokrasi, kuasa memerintah dipegang oleh kerajaan yang dipilih oleh rakyat melalui pilihan raya.</li>
+<li><b>Kedaulatan undang-undang</b> — kerajaan dan rakyat keseluruhannya tertakluk di bawah undang-undang bagi memastikan keamanan negara; <b>kandungan Perlembagaan Persekutuan Tanah Melayu 1957</b> menjadi asas kedaulatan negara yang merdeka dan memelihara hak rakyat.</li>
+<li><b>Lambang kebangsaan</b> — <b>Jata Negara, lagu kebangsaan, bendera kebangsaan dan bunga kebangsaan</b> merupakan identiti dan jati diri rakyat serta simbol perpaduan; setiap elemen mempunyai pengertian berdasarkan sosiobudaya dan sejarah negara.</li>
+<li><b>Pengiktirafan sebagai rakyat</b> — membolehkan rakyat mendapat <b>hak asasi</b> seperti kebebasan bersuara dan mengeluarkan pendapat; perlembagaan perlu dipatuhi setiap warganegara; rakyat mempunyai hak dan tanggungjawab terhadap negara dan sebaliknya.</li>
+</ul>
+`}
+]}
+]}
+];
+
+/* ===== Rendering ===== */
+const content = document.getElementById('content');
+let doneSet = new Set();
+let totalTopics = 0;
+
+function badgeHTML(b){
+  if(b.startsWith('keluar:')) return '<span class="badge b-keluar">'+b.slice(7)+'</span>';
+  if(b==='f2') return '<span class="badge b-fokus2">FOKUS ★★</span>';
+  if(b==='f1') return '<span class="badge b-fokus1">FOKUS ★</span>';
+  return '';
+}
+
+function render(){
+  let html = '';
+  let idx = 0;
+  DATA.forEach(tj => {
+    html += '<section class="tajuk-block" data-tajuk="'+tj.tajuk+'">';
+    html += '<div class="tajuk-head"><h2>'+tj.label+'</h2><span>Topik fokus SPM 2026 · Tingkatan 4</span></div>';
+    tj.babs.forEach(bab => {
+      html += '<div class="bab-card"><div class="bab-head"><span class="bab-icon">'+(BAB_ICONS[bab.bab]||'📖')+'</span><span class="bab-num">'+bab.bab+'</span><span class="bab-title">'+bab.title+'</span></div>';
+      bab.topics.forEach(tp => {
+        const id = 'tp'+(idx++);
+        const badges = (tp.badges||[]).map(badgeHTML).join(' ');
+        html += '<div class="topic" id="'+id+'" data-search="'+(bab.bab+' '+bab.title+' '+tp.t).toLowerCase()+'">';
+        html += '<button class="topic-btn" onclick="toggleTopic(\''+id+'\')" aria-expanded="false">';
+        html += '<input type="checkbox" class="done-box" onclick="event.stopPropagation(); markDone(\''+id+'\', this.checked)" title="Tandakan selesai dibaca">';
+        html += '<span class="topic-title">'+tp.t+'</span> '+badges;
+        html += '<span class="caret">›</span></button>';
+        html += '<div class="topic-body">'+tp.c+'</div></div>';
+      });
+      html += '</div>';
+    });
+    html += '</section>';
+  });
+  content.innerHTML = html;
+  totalTopics = idx;
+  updateProgress();
+}
+
+function toggleTopic(id){
+  const el = document.getElementById(id);
+  el.classList.toggle('open');
+  el.querySelector('.topic-btn').setAttribute('aria-expanded', el.classList.contains('open'));
+}
+
+function markDone(id, checked){
+  const el = document.getElementById(id);
+  if(checked){ doneSet.add(id); el.classList.add('done'); }
+  else { doneSet.delete(id); el.classList.remove('done'); }
+  updateProgress();
+}
+
+function updateProgress(){
+  const n = doneSet.size;
+  const pct = totalTopics ? Math.round(n/totalTopics*100) : 0;
+  document.getElementById('pFill').style.width = pct+'%';
+  document.getElementById('pLabel').textContent = n+' / '+totalTopics+' topik selesai dibaca ('+pct+'%) — kemajuan disimpan sepanjang sesi ini sahaja';
+}
+
+/* ===== Tapisan ===== */
+let activeTajuk = 'all';
+function setTab(btn){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  activeTajuk = btn.dataset.tajuk;
+  applyFilter();
+}
+
+function applyFilter(){
+  const q = document.getElementById('search').value.trim().toLowerCase();
+  let anyVisible = false;
+  document.querySelectorAll('.tajuk-block').forEach(sec => {
+    const tajukMatch = (activeTajuk==='all' || sec.dataset.tajuk===activeTajuk);
+    let secVisible = false;
+    sec.querySelectorAll('.bab-card').forEach(card => {
+      let cardVisible = false;
+      card.querySelectorAll('.topic').forEach(tp => {
+        const hit = tajukMatch && (!q || tp.dataset.search.includes(q) || tp.querySelector('.topic-body').textContent.toLowerCase().includes(q));
+        tp.classList.toggle('hidden', !hit);
+        if(hit){ cardVisible = true; if(q) tp.classList.add('open'); }
+      });
+      card.classList.toggle('hidden', !cardVisible);
+      if(cardVisible) secVisible = true;
+    });
+    sec.classList.toggle('hidden', !secVisible);
+    if(secVisible) anyVisible = true;
+  });
+  document.getElementById('emptyMsg').style.display = anyVisible ? 'none' : 'block';
+}
+
+/* ===== Mod gelap ===== */
+function toggleMode(){
+  document.body.classList.toggle('dark');
+  document.getElementById('modeBtn').textContent =
+    document.body.classList.contains('dark') ? '☀️ Mod Cerah' : '🌙 Mod Gelap';
+}
+
+/* ===== Ikon bab & Lampu tip ===== */
+const BAB_ICONS = {
+  'Bab 1':'🏛️','Bab 2':'✊','Bab 3':'⚔️','Bab 4':'🔄','Bab 5':'📜',
+  'Bab 6':'🚨','Bab 7':'🕊️','Bab 8':'🗳️','Bab 9':'🖋️','Bab 10':'🎆'
+};
+const TIPS = [
+  'Mulakan dengan topik berlabel FOKUS ★★ — itu sasaran utama SPM 2026!',
+  'Topik berlabel SPM/SPMU 2025 sudah keluar tahun lepas. Baca sebagai pengukuhan, tetapi jangan abaikan terus.',
+  'Guna teknik F-H-C-I bila menjawab KBAT: Fakta, Huraian, Contoh, Impak.',
+  'Bab 5 (PTM 1948) dan Bab 9 (Perjanjian PTM 1957) sering dibandingkan dalam soalan — kuasai perbezaan keduanya.',
+  'Hafal tarikh penting: 1 Feb 1948 (PTM), 20 Jun 1948 (Darurat), 27 Julai 1955 (PRU pertama), 31 Ogos 1957 (Merdeka).',
+  'Untuk Bab 2, bezakan nasionalisme bersifat SEDERHANA dan RADIKAL — ini kegemaran penggubal soalan!',
+  'Lukis peta minda ringkas selepas habis baca setiap topik. Otak lebih mudah ingat visual.',
+  'Suruhanjaya Reid ada 5 tokoh dan 4 isu pertimbangan utama — pastikan anda boleh senaraikan semuanya.',
+  'Ulang kaji 25 minit + rehat 5 minit (Teknik Pomodoro) lebih berkesan daripada membaca 3 jam berterusan.',
+  'Tanda ✓ setiap topik yang selesai — melihat bar kemajuan naik akan menaikkan semangat anda!',
+  'Baca kesan Darurat (Bab 6) bersama langkah menangani ancaman komunis — soalan sering gabungkan kedua-duanya.',
+  'Sebelum tidur, imbas semula 3 fakta baharu yang anda pelajari hari ini. Ingatan jangka panjang terbina waktu tidur!'
+];
+let tipIdx = Math.floor(Math.random()*TIPS.length);
+function toggleLampu(forceClose){
+  const pop = document.getElementById('lampuPop');
+  if(forceClose===true || pop.classList.contains('show')){ pop.classList.remove('show'); return; }
+  document.getElementById('lampuText').textContent = TIPS[tipIdx];
+  pop.classList.add('show');
+}
+function nextTip(){
+  tipIdx = (tipIdx + 1) % TIPS.length;
+  const el = document.getElementById('lampuText');
+  el.style.opacity = 0;
+  setTimeout(()=>{ el.textContent = TIPS[tipIdx]; el.style.transition='opacity .3s'; el.style.opacity = 1; }, 180);
+}
+
+render();
+</script>
+</body>
+</html>
